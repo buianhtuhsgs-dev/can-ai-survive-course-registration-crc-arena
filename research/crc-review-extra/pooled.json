@@ -1,0 +1,23 @@
+{
+  "early_minus_late_vs_planner_pp": {
+    "estimate": 0.2604,
+    "ci95": [
+      -4.9479,
+      5.2083
+    ]
+  },
+  "early_minus_late_vs_support_pp": {
+    "estimate": -1.0417,
+    "ci95": [
+      -6.5104,
+      4.4271
+    ]
+  },
+  "support_gap_minus_planner_gap_pp": {
+    "estimate": -1.3021,
+    "ci95": [
+      -4.1667,
+      1.5625
+    ]
+  }
+}

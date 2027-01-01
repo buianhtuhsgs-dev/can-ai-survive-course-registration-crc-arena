@@ -1,0 +1,11 @@
+{
+  "legs": 4050,
+  "schedules": 8100,
+  "base_worlds": 315,
+  "mismatches": 0,
+  "planner_selfplay_wdl": [
+    46,
+    88,
+    46
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "same_order_only": [
+    [
+      1,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      25,
+      0
+    ],
+    [
+      31,
+      0
+    ],
+    [
+      37,
+      1
+    ],
+    [
+      49,
+      0
+    ],
+    [
+      55,
+      0
+    ],
+    [
+      89,
+      0
+    ]
+  ],
+  "opposite_order_only": [],
+  "pairs": 192,
+  "board": 1,
+  "seat": 0,
+  "case": [
+    "scarce",
+    178476796636791860943151962103372367
+  ],
+  "quality": 0.44000000000000006,
+  "optimum": [
+    "S4620",
+    "S3807",
+    "S7795",
+    "S6934",
+    "S4145",
+    "S6204",
+    "S8623",
+    "S8959",
+    "S3071"
+  ],
+  "plans": 578,
+  "identical_opening": true,
+  "runs": [
+    {
+      "crowd": "early",
+      "policy": "early",
+      "first_six": [
+        {
+          "ms": 400,
+          "op": "add",
+          "course": "BIO",
+          "section": "S4620",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1015,
+          "op": "add",
+          "course": "MAT",
+          "section": "S3807",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1532,
+          "op": "add",
+          "course": "ORG",
+          "section": "S7795",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1999,
+          "op": "add",
+          "course": "ANA",
+          "section": "S6934",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 2520,
+          "op": "add",
+          "course": "DATA",
+          "section": "S4145",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 3007,
+          "op": "add",
+          "course": "POL",
+          "section": "S6204",
+          "outcome": "ok",
+          "reply": "ok"
+        }
+      ],
+      "missing": [],
+      "complete": 1,
+      "held": "S3071 S3807 S4145 S4620 S6204 S6934 S7795 S8623 S8959",
+      "earned": 0.44000000000000006
+    },
+    {
+      "crowd": "early",
+      "policy": "late",
+      "first_six": [
+        {
+          "ms": 400,
+          "op": "add",
+          "course": "ANA",
+          "section": "S6934",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1015,
+          "op": "add",
+          "course": "DATA",
+          "section": "S4145",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1532,
+          "op": "add",
+          "course": "POL",
+          "section": "S6204",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1999,
+          "op": "add",
+          "course": "HCM",
+          "section": "S8623",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 2520,
+          "op": "add",
+          "course": "SKILL",
+          "section": "S8959",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 3007,
+          "op": "add",
+          "course": "MAT",
+          "section": "S3807",
+          "outcome": "full",
+          "reply": "full"
+        }
+      ],
+      "missing": [
+        "BIO",
+        "MAT"
+      ],
+      "complete": 0,
+      "held": "S3071 S4145 S6204 S6934 S7795 S8623 S8959",
+      "earned": 0.0
+    },
+    {
+      "crowd": "late",
+      "policy": "early",
+      "first_six": [
+        {
+          "ms": 400,
+          "op": "add",
+          "course": "BIO",
+          "section": "S4620",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1015,
+          "op": "add",
+          "course": "MAT",
+          "section": "S3807",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1532,
+          "op": "add",
+          "course": "ORG",
+          "section": "S7795",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1999,
+          "op": "add",
+          "course": "ANA",
+          "section": "S6934",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 2520,
+          "op": "add",
+          "course": "DATA",
+          "section": "S4145",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 3007,
+          "op": "add",
+          "course": "POL",
+          "section": "S6204",
+          "outcome": "full",
+          "reply": "full"
+        }
+      ],
+      "missing": [
+        "POL"
+      ],
+      "complete": 0,
+      "held": "S3071 S3807 S4145 S4620 S6934 S7795 S8623 S8959",
+      "earned": 0.0
+    },
+    {
+      "crowd": "late",
+      "policy": "late",
+      "first_six": [
+        {
+          "ms": 400,
+          "op": "add",
+          "course": "ANA",
+          "section": "S6934",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1015,
+          "op": "add",
+          "course": "DATA",
+          "section": "S4145",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1532,
+          "op": "add",
+          "course": "POL",
+          "section": "S6204",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 1999,
+          "op": "add",
+          "course": "HCM",
+          "section": "S8623",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 2520,
+          "op": "add",
+          "course": "SKILL",
+          "section": "S8959",
+          "outcome": "ok",
+          "reply": "ok"
+        },
+        {
+          "ms": 3007,
+          "op": "add",
+          "course": "BIO",
+          "section": "S4620",
+          "outcome": "ok",
+          "reply": "ok"
+        }
+      ],
+      "missing": [],
+      "complete": 1,
+      "held": "S3071 S3807 S4145 S4620 S6204 S6934 S7795 S8623 S8959",
+      "earned": 0.44000000000000006
+    }
+  ]
+}

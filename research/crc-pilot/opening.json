@@ -1,0 +1,416 @@
+{
+  "t": 0,
+  "deadline": 30000,
+  "last": "start",
+  "online": true,
+  "snapshot_at": 0,
+  "held": [],
+  "preferences": {
+    "early": 0.35,
+    "late": 0.08,
+    "overload": 0.1,
+    "gap": 0.12,
+    "days": 0.35
+  },
+  "courses": [
+    {
+      "id": "SKILL",
+      "name": "Kỹ năng bổ trợ",
+      "weight": 1
+    },
+    {
+      "id": "ORG",
+      "name": "Hoá hữu cơ",
+      "weight": 3
+    },
+    {
+      "id": "AI",
+      "name": "Nhập môn công nghệ số và ứng dụng AI",
+      "weight": 1
+    },
+    {
+      "id": "DATA",
+      "name": "Nhập môn phân tích dữ liệu",
+      "weight": 2
+    },
+    {
+      "id": "BIO",
+      "name": "Động vật học động vật không xương sống",
+      "weight": 3
+    },
+    {
+      "id": "ANA",
+      "name": "Hoá phân tích",
+      "weight": 2
+    },
+    {
+      "id": "HCM",
+      "name": "Tư tưởng Hồ Chí Minh",
+      "weight": 1
+    },
+    {
+      "id": "MAT",
+      "name": "Giải tích 2",
+      "weight": 3
+    },
+    {
+      "id": "POL",
+      "name": "Kinh tế chính trị",
+      "weight": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "S4078",
+      "course": "DATA",
+      "slots": [
+        32,
+        33,
+        34
+      ],
+      "cap": 8,
+      "min_size": 0,
+      "free": 8
+    },
+    {
+      "id": "S1430",
+      "course": "DATA",
+      "slots": [
+        8,
+        9,
+        10
+      ],
+      "cap": 8,
+      "min_size": 0,
+      "free": 8
+    },
+    {
+      "id": "S8667",
+      "course": "HCM",
+      "slots": [
+        14,
+        15
+      ],
+      "cap": 7,
+      "min_size": 0,
+      "free": 7
+    },
+    {
+      "id": "S1748",
+      "course": "BIO",
+      "slots": [
+        36,
+        37,
+        43,
+        44
+      ],
+      "cap": 16,
+      "min_size": 0,
+      "free": 16
+    },
+    {
+      "id": "S6382",
+      "course": "ANA",
+      "slots": [
+        1,
+        2,
+        3
+      ],
+      "cap": 10,
+      "min_size": 0,
+      "free": 10
+    },
+    {
+      "id": "S8142",
+      "course": "SKILL",
+      "slots": [
+        63,
+        64,
+        65
+      ],
+      "cap": 7,
+      "min_size": 0,
+      "free": 7
+    },
+    {
+      "id": "S2281",
+      "course": "SKILL",
+      "slots": [
+        44,
+        45,
+        46
+      ],
+      "cap": 7,
+      "min_size": 0,
+      "free": 7
+    },
+    {
+      "id": "S1761",
+      "course": "DATA",
+      "slots": [
+        42,
+        43,
+        44
+      ],
+      "cap": 8,
+      "min_size": 0,
+      "free": 8
+    },
+    {
+      "id": "S9569",
+      "course": "SKILL",
+      "slots": [
+        20,
+        21,
+        22
+      ],
+      "cap": 7,
+      "min_size": 0,
+      "free": 7
+    },
+    {
+      "id": "S3254",
+      "course": "DATA",
+      "slots": [
+        15,
+        16,
+        17
+      ],
+      "cap": 8,
+      "min_size": 0,
+      "free": 8
+    },
+    {
+      "id": "S8157",
+      "course": "HCM",
+      "slots": [
+        60,
+        61
+      ],
+      "cap": 7,
+      "min_size": 0,
+      "free": 7
+    },
+    {
+      "id": "S5500",
+      "course": "MAT",
+      "slots": [
+        2,
+        3,
+        4
+      ],
+      "cap": 11,
+      "min_size": 0,
+      "free": 11
+    },
+    {
+      "id": "S4408",
+      "course": "POL",
+      "slots": [
+        60,
+        61
+      ],
+      "cap": 6,
+      "min_size": 0,
+      "free": 6
+    },
+    {
+      "id": "S8719",
+      "course": "SKILL",
+      "slots": [
+        26,
+        27,
+        28
+      ],
+      "cap": 7,
+      "min_size": 0,
+      "free": 7
+    },
+    {
+      "id": "S6796",
+      "course": "MAT",
+      "slots": [
+        9,
+        10,
+        11
+      ],
+      "cap": 11,
+      "min_size": 0,
+      "free": 11
+    },
+    {
+      "id": "S9985",
+      "course": "POL",
+      "slots": [
+        52,
+        53
+      ],
+      "cap": 6,
+      "min_size": 0,
+      "free": 6
+    },
+    {
+      "id": "S9933",
+      "course": "POL",
+      "slots": [
+        18,
+        19
+      ],
+      "cap": 6,
+      "min_size": 0,
+      "free": 6
+    },
+    {
+      "id": "S5627",
+      "course": "POL",
+      "slots": [
+        31,
+        32
+      ],
+      "cap": 6,
+      "min_size": 0,
+      "free": 6
+    },
+    {
+      "id": "S9297",
+      "course": "AI",
+      "slots": [
+        82
+      ],
+      "cap": 36,
+      "min_size": 0,
+      "free": 36
+    },
+    {
+      "id": "S2506",
+      "course": "MAT",
+      "slots": [
+        57,
+        58,
+        59
+      ],
+      "cap": 11,
+      "min_size": 0,
+      "free": 11
+    },
+    {
+      "id": "S2343",
+      "course": "HCM",
+      "slots": [
+        56,
+        57
+      ],
+      "cap": 7,
+      "min_size": 0,
+      "free": 7
+    },
+    {
+      "id": "S4460",
+      "course": "POL",
+      "slots": [
+        12,
+        13
+      ],
+      "cap": 6,
+      "min_size": 0,
+      "free": 6
+    },
+    {
+      "id": "S6925",
+      "course": "BIO",
+      "slots": [
+        25,
+        26,
+        34,
+        35
+      ],
+      "cap": 16,
+      "min_size": 0,
+      "free": 16
+    },
+    {
+      "id": "S8105",
+      "course": "ORG",
+      "slots": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "cap": 16,
+      "min_size": 0,
+      "free": 16
+    },
+    {
+      "id": "S2346",
+      "course": "ANA",
+      "slots": [
+        62,
+        63,
+        64
+      ],
+      "cap": 10,
+      "min_size": 0,
+      "free": 10
+    },
+    {
+      "id": "S2967",
+      "course": "HCM",
+      "slots": [
+        1,
+        2
+      ],
+      "cap": 7,
+      "min_size": 0,
+      "free": 7
+    },
+    {
+      "id": "S3337",
+      "course": "HCM",
+      "slots": [
+        63,
+        64
+      ],
+      "cap": 7,
+      "min_size": 0,
+      "free": 7
+    },
+    {
+      "id": "S1834",
+      "course": "ORG",
+      "slots": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "cap": 16,
+      "min_size": 0,
+      "free": 16
+    },
+    {
+      "id": "S4207",
+      "course": "ANA",
+      "slots": [
+        8,
+        9,
+        10
+      ],
+      "cap": 10,
+      "min_size": 0,
+      "free": 10
+    },
+    {
+      "id": "S3771",
+      "course": "SKILL",
+      "slots": [
+        14,
+        15,
+        16
+      ],
+      "cap": 7,
+      "min_size": 0,
+      "free": 7
+    }
+  ]
+}

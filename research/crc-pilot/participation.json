@@ -1,0 +1,60 @@
+{
+  "scope": "Exploratory reanalysis of existing Core boards",
+  "clock_ms": 300,
+  "metric": "completion after cancellation",
+  "design": {
+    "solo": "one active entrant, no background",
+    "pair": "both entrants, no background",
+    "background_only": "one active entrant plus 34 scripted students",
+    "full": "both entrants plus 34 scripted students"
+  },
+  "controls": "Keep capacities, minima, seat orientation and keyed draws fixed.",
+  "intervals": "4000 resamples of paired worlds within Core groups, RNG seed 731",
+  "counts_and_effects": {
+    "worlds": 150,
+    "paired_seats": 300,
+    "solo": {
+      "hybrid": 300,
+      "repair": 300,
+      "repair_minus_hybrid_pp": 0.0
+    },
+    "pair": {
+      "hybrid": 300,
+      "repair": 300,
+      "repair_minus_hybrid_pp": 0.0
+    },
+    "background_only": {
+      "hybrid": 272,
+      "repair": 283,
+      "repair_minus_hybrid_pp": 3.6666666666666665
+    },
+    "full": {
+      "hybrid": 263,
+      "repair": 277,
+      "repair_minus_hybrid_pp": 4.666666666666667
+    },
+    "full_minus_background_only": {
+      "hybrid": {
+        "change_pp": -3.0,
+        "bootstrap_95_pp": [
+          -5.666666666666667,
+          -0.6666666666666666
+        ]
+      },
+      "repair": {
+        "change_pp": -2.0,
+        "bootstrap_95_pp": [
+          -4.333333333333333,
+          0.0
+        ]
+      },
+      "repair_minus_hybrid": {
+        "change_pp": 1.0,
+        "bootstrap_95_pp": [
+          -2.0,
+          4.333333333333333
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,2036 @@
+{
+  "design": {
+    "seed": 1901843,
+    "seed_offset": "1645504557321206042154969182557350504982735865633579863348609024",
+    "random_bits": 206,
+    "fresh_panels": 3,
+    "profiles": [
+      "calm",
+      "scarce",
+      "rush",
+      "outage",
+      "churn",
+      "shift"
+    ],
+    "subsets": 56,
+    "effects": [
+      "EE-EL",
+      "LE-LL",
+      "(EE-EL)-(LE-LL)"
+    ],
+    "paired_seat_table_rows_E_and_columns_L": [
+      -1,
+      0,
+      1
+    ]
+  },
+  "original": {
+    "worlds": 336,
+    "legs": 2688,
+    "per_cell": 672,
+    "per_subset_cell": 12,
+    "successes": {
+      "EE": 368,
+      "EL": 245,
+      "LE": 243,
+      "LL": 372
+    },
+    "effects_pp": [
+      18.30357,
+      -19.19643,
+      37.5
+    ],
+    "positive": 51,
+    "zero": 3,
+    "negative": 2,
+    "strict": 35,
+    "opposite_strict": 0,
+    "median_interaction_pp": 33.33333,
+    "paired_seat_table": [
+      [
+        16,
+        10,
+        0
+      ],
+      [
+        78,
+        414,
+        5
+      ],
+      [
+        54,
+        81,
+        14
+      ]
+    ],
+    "strict_paired_seats": 54,
+    "opposite_strict_paired_seats": 0,
+    "subset_effect_counts": {
+      "BIO MAT ORG": [
+        -1,
+        -4,
+        3
+      ],
+      "BIO MAT ANA": [
+        2,
+        -5,
+        7
+      ],
+      "BIO MAT DATA": [
+        2,
+        -3,
+        5
+      ],
+      "BIO MAT POL": [
+        3,
+        -2,
+        5
+      ],
+      "BIO MAT HCM": [
+        8,
+        0,
+        8
+      ],
+      "BIO MAT SKILL": [
+        1,
+        -3,
+        4
+      ],
+      "BIO ORG ANA": [
+        -1,
+        -3,
+        2
+      ],
+      "BIO ORG DATA": [
+        -1,
+        -9,
+        8
+      ],
+      "BIO ORG POL": [
+        -1,
+        -1,
+        0
+      ],
+      "BIO ORG HCM": [
+        0,
+        -2,
+        2
+      ],
+      "BIO ORG SKILL": [
+        5,
+        -4,
+        9
+      ],
+      "BIO ANA DATA": [
+        3,
+        -3,
+        6
+      ],
+      "BIO ANA POL": [
+        2,
+        -6,
+        8
+      ],
+      "BIO ANA HCM": [
+        -3,
+        -4,
+        1
+      ],
+      "BIO ANA SKILL": [
+        2,
+        -2,
+        4
+      ],
+      "BIO DATA POL": [
+        4,
+        -2,
+        6
+      ],
+      "BIO DATA HCM": [
+        4,
+        -2,
+        6
+      ],
+      "BIO DATA SKILL": [
+        5,
+        -1,
+        6
+      ],
+      "BIO POL HCM": [
+        4,
+        -3,
+        7
+      ],
+      "BIO POL SKILL": [
+        2,
+        -3,
+        5
+      ],
+      "BIO HCM SKILL": [
+        2,
+        -2,
+        4
+      ],
+      "MAT ORG ANA": [
+        1,
+        -2,
+        3
+      ],
+      "MAT ORG DATA": [
+        4,
+        -1,
+        5
+      ],
+      "MAT ORG POL": [
+        6,
+        -1,
+        7
+      ],
+      "MAT ORG HCM": [
+        4,
+        -2,
+        6
+      ],
+      "MAT ORG SKILL": [
+        2,
+        -2,
+        4
+      ],
+      "MAT ANA DATA": [
+        3,
+        -7,
+        10
+      ],
+      "MAT ANA POL": [
+        3,
+        -3,
+        6
+      ],
+      "MAT ANA HCM": [
+        1,
+        0,
+        1
+      ],
+      "MAT ANA SKILL": [
+        2,
+        -2,
+        4
+      ],
+      "MAT DATA POL": [
+        3,
+        0,
+        3
+      ],
+      "MAT DATA HCM": [
+        2,
+        2,
+        0
+      ],
+      "MAT DATA SKILL": [
+        6,
+        1,
+        5
+      ],
+      "MAT POL HCM": [
+        -1,
+        -4,
+        3
+      ],
+      "MAT POL SKILL": [
+        2,
+        -1,
+        3
+      ],
+      "MAT HCM SKILL": [
+        2,
+        -3,
+        5
+      ],
+      "ORG ANA DATA": [
+        3,
+        -2,
+        5
+      ],
+      "ORG ANA POL": [
+        3,
+        -4,
+        7
+      ],
+      "ORG ANA HCM": [
+        5,
+        -3,
+        8
+      ],
+      "ORG ANA SKILL": [
+        3,
+        -3,
+        6
+      ],
+      "ORG DATA POL": [
+        4,
+        -6,
+        10
+      ],
+      "ORG DATA HCM": [
+        0,
+        0,
+        0
+      ],
+      "ORG DATA SKILL": [
+        1,
+        -3,
+        4
+      ],
+      "ORG POL HCM": [
+        1,
+        -3,
+        4
+      ],
+      "ORG POL SKILL": [
+        3,
+        -4,
+        7
+      ],
+      "ORG HCM SKILL": [
+        0,
+        -3,
+        3
+      ],
+      "ANA DATA POL": [
+        3,
+        -4,
+        7
+      ],
+      "ANA DATA HCM": [
+        0,
+        1,
+        -1
+      ],
+      "ANA DATA SKILL": [
+        0,
+        1,
+        -1
+      ],
+      "ANA POL HCM": [
+        4,
+        0,
+        4
+      ],
+      "ANA POL SKILL": [
+        2,
+        -2,
+        4
+      ],
+      "ANA HCM SKILL": [
+        0,
+        -4,
+        4
+      ],
+      "DATA POL HCM": [
+        2,
+        1,
+        1
+      ],
+      "DATA POL SKILL": [
+        2,
+        0,
+        2
+      ],
+      "DATA HCM SKILL": [
+        3,
+        0,
+        3
+      ],
+      "POL HCM SKILL": [
+        2,
+        -2,
+        4
+      ]
+    }
+  },
+  "fresh_panels": [
+    {
+      "worlds": 336,
+      "legs": 2688,
+      "per_cell": 672,
+      "per_subset_cell": 12,
+      "successes": {
+        "EE": 363,
+        "EL": 223,
+        "LE": 223,
+        "LL": 357
+      },
+      "effects_pp": [
+        20.83333,
+        -19.94048,
+        40.77381
+      ],
+      "positive": 55,
+      "zero": 0,
+      "negative": 1,
+      "strict": 39,
+      "opposite_strict": 0,
+      "median_interaction_pp": 41.66667,
+      "paired_seat_table": [
+        [
+          9,
+          8,
+          0
+        ],
+        [
+          87,
+          401,
+          10
+        ],
+        [
+          58,
+          89,
+          10
+        ]
+      ],
+      "strict_paired_seats": 58,
+      "opposite_strict_paired_seats": 0,
+      "subset_effect_counts": {
+        "BIO MAT ORG": [
+          4,
+          0,
+          4
+        ],
+        "BIO MAT ANA": [
+          1,
+          -1,
+          2
+        ],
+        "BIO MAT DATA": [
+          0,
+          -2,
+          2
+        ],
+        "BIO MAT POL": [
+          1,
+          3,
+          -2
+        ],
+        "BIO MAT HCM": [
+          1,
+          -3,
+          4
+        ],
+        "BIO MAT SKILL": [
+          2,
+          -3,
+          5
+        ],
+        "BIO ORG ANA": [
+          0,
+          -5,
+          5
+        ],
+        "BIO ORG DATA": [
+          1,
+          -2,
+          3
+        ],
+        "BIO ORG POL": [
+          3,
+          -2,
+          5
+        ],
+        "BIO ORG HCM": [
+          3,
+          -7,
+          10
+        ],
+        "BIO ORG SKILL": [
+          1,
+          -1,
+          2
+        ],
+        "BIO ANA DATA": [
+          2,
+          0,
+          2
+        ],
+        "BIO ANA POL": [
+          2,
+          -4,
+          6
+        ],
+        "BIO ANA HCM": [
+          5,
+          -5,
+          10
+        ],
+        "BIO ANA SKILL": [
+          3,
+          -6,
+          9
+        ],
+        "BIO DATA POL": [
+          4,
+          -2,
+          6
+        ],
+        "BIO DATA HCM": [
+          3,
+          1,
+          2
+        ],
+        "BIO DATA SKILL": [
+          3,
+          -3,
+          6
+        ],
+        "BIO POL HCM": [
+          3,
+          -2,
+          5
+        ],
+        "BIO POL SKILL": [
+          4,
+          -4,
+          8
+        ],
+        "BIO HCM SKILL": [
+          0,
+          -4,
+          4
+        ],
+        "MAT ORG ANA": [
+          -2,
+          -6,
+          4
+        ],
+        "MAT ORG DATA": [
+          5,
+          -2,
+          7
+        ],
+        "MAT ORG POL": [
+          3,
+          -1,
+          4
+        ],
+        "MAT ORG HCM": [
+          4,
+          -2,
+          6
+        ],
+        "MAT ORG SKILL": [
+          0,
+          -1,
+          1
+        ],
+        "MAT ANA DATA": [
+          5,
+          -4,
+          9
+        ],
+        "MAT ANA POL": [
+          2,
+          -1,
+          3
+        ],
+        "MAT ANA HCM": [
+          3,
+          -5,
+          8
+        ],
+        "MAT ANA SKILL": [
+          2,
+          -3,
+          5
+        ],
+        "MAT DATA POL": [
+          0,
+          -4,
+          4
+        ],
+        "MAT DATA HCM": [
+          4,
+          0,
+          4
+        ],
+        "MAT DATA SKILL": [
+          1,
+          -1,
+          2
+        ],
+        "MAT POL HCM": [
+          1,
+          0,
+          1
+        ],
+        "MAT POL SKILL": [
+          4,
+          0,
+          4
+        ],
+        "MAT HCM SKILL": [
+          5,
+          -3,
+          8
+        ],
+        "ORG ANA DATA": [
+          4,
+          -1,
+          5
+        ],
+        "ORG ANA POL": [
+          0,
+          -2,
+          2
+        ],
+        "ORG ANA HCM": [
+          -1,
+          -2,
+          1
+        ],
+        "ORG ANA SKILL": [
+          3,
+          -3,
+          6
+        ],
+        "ORG DATA POL": [
+          3,
+          -2,
+          5
+        ],
+        "ORG DATA HCM": [
+          3,
+          -3,
+          6
+        ],
+        "ORG DATA SKILL": [
+          4,
+          -4,
+          8
+        ],
+        "ORG POL HCM": [
+          5,
+          -3,
+          8
+        ],
+        "ORG POL SKILL": [
+          2,
+          -2,
+          4
+        ],
+        "ORG HCM SKILL": [
+          2,
+          -4,
+          6
+        ],
+        "ANA DATA POL": [
+          2,
+          -1,
+          3
+        ],
+        "ANA DATA HCM": [
+          6,
+          -4,
+          10
+        ],
+        "ANA DATA SKILL": [
+          3,
+          -4,
+          7
+        ],
+        "ANA POL HCM": [
+          3,
+          -6,
+          9
+        ],
+        "ANA POL SKILL": [
+          2,
+          -2,
+          4
+        ],
+        "ANA HCM SKILL": [
+          1,
+          -3,
+          4
+        ],
+        "DATA POL HCM": [
+          5,
+          0,
+          5
+        ],
+        "DATA POL SKILL": [
+          3,
+          -2,
+          5
+        ],
+        "DATA HCM SKILL": [
+          4,
+          -1,
+          5
+        ],
+        "POL HCM SKILL": [
+          3,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "worlds": 336,
+      "legs": 2688,
+      "per_cell": 672,
+      "per_subset_cell": 12,
+      "successes": {
+        "EE": 377,
+        "EL": 242,
+        "LE": 266,
+        "LL": 407
+      },
+      "effects_pp": [
+        20.08929,
+        -20.98214,
+        41.07143
+      ],
+      "positive": 55,
+      "zero": 0,
+      "negative": 1,
+      "strict": 42,
+      "opposite_strict": 0,
+      "median_interaction_pp": 41.66667,
+      "paired_seat_table": [
+        [
+          18,
+          8,
+          1
+        ],
+        [
+          80,
+          399,
+          4
+        ],
+        [
+          55,
+          100,
+          7
+        ]
+      ],
+      "strict_paired_seats": 55,
+      "opposite_strict_paired_seats": 1,
+      "subset_effect_counts": {
+        "BIO MAT ORG": [
+          0,
+          -2,
+          2
+        ],
+        "BIO MAT ANA": [
+          1,
+          -1,
+          2
+        ],
+        "BIO MAT DATA": [
+          1,
+          -2,
+          3
+        ],
+        "BIO MAT POL": [
+          -1,
+          -3,
+          2
+        ],
+        "BIO MAT HCM": [
+          2,
+          -2,
+          4
+        ],
+        "BIO MAT SKILL": [
+          1,
+          -2,
+          3
+        ],
+        "BIO ORG ANA": [
+          3,
+          -2,
+          5
+        ],
+        "BIO ORG DATA": [
+          2,
+          0,
+          2
+        ],
+        "BIO ORG POL": [
+          1,
+          -3,
+          4
+        ],
+        "BIO ORG HCM": [
+          2,
+          -3,
+          5
+        ],
+        "BIO ORG SKILL": [
+          2,
+          -5,
+          7
+        ],
+        "BIO ANA DATA": [
+          3,
+          -3,
+          6
+        ],
+        "BIO ANA POL": [
+          5,
+          -1,
+          6
+        ],
+        "BIO ANA HCM": [
+          4,
+          0,
+          4
+        ],
+        "BIO ANA SKILL": [
+          5,
+          1,
+          4
+        ],
+        "BIO DATA POL": [
+          2,
+          -5,
+          7
+        ],
+        "BIO DATA HCM": [
+          2,
+          -2,
+          4
+        ],
+        "BIO DATA SKILL": [
+          2,
+          -3,
+          5
+        ],
+        "BIO POL HCM": [
+          -1,
+          -2,
+          1
+        ],
+        "BIO POL SKILL": [
+          4,
+          -1,
+          5
+        ],
+        "BIO HCM SKILL": [
+          2,
+          -2,
+          4
+        ],
+        "MAT ORG ANA": [
+          4,
+          -2,
+          6
+        ],
+        "MAT ORG DATA": [
+          4,
+          -2,
+          6
+        ],
+        "MAT ORG POL": [
+          3,
+          -5,
+          8
+        ],
+        "MAT ORG HCM": [
+          -2,
+          -1,
+          -1
+        ],
+        "MAT ORG SKILL": [
+          2,
+          -1,
+          3
+        ],
+        "MAT ANA DATA": [
+          4,
+          -1,
+          5
+        ],
+        "MAT ANA POL": [
+          5,
+          -4,
+          9
+        ],
+        "MAT ANA HCM": [
+          4,
+          -3,
+          7
+        ],
+        "MAT ANA SKILL": [
+          4,
+          -2,
+          6
+        ],
+        "MAT DATA POL": [
+          5,
+          -6,
+          11
+        ],
+        "MAT DATA HCM": [
+          4,
+          -4,
+          8
+        ],
+        "MAT DATA SKILL": [
+          4,
+          -1,
+          5
+        ],
+        "MAT POL HCM": [
+          7,
+          -2,
+          9
+        ],
+        "MAT POL SKILL": [
+          2,
+          0,
+          2
+        ],
+        "MAT HCM SKILL": [
+          -1,
+          -4,
+          3
+        ],
+        "ORG ANA DATA": [
+          2,
+          -2,
+          4
+        ],
+        "ORG ANA POL": [
+          6,
+          0,
+          6
+        ],
+        "ORG ANA HCM": [
+          0,
+          -2,
+          2
+        ],
+        "ORG ANA SKILL": [
+          4,
+          -2,
+          6
+        ],
+        "ORG DATA POL": [
+          2,
+          -3,
+          5
+        ],
+        "ORG DATA HCM": [
+          3,
+          -6,
+          9
+        ],
+        "ORG DATA SKILL": [
+          2,
+          -1,
+          3
+        ],
+        "ORG POL HCM": [
+          -3,
+          -5,
+          2
+        ],
+        "ORG POL SKILL": [
+          3,
+          -3,
+          6
+        ],
+        "ORG HCM SKILL": [
+          -2,
+          -6,
+          4
+        ],
+        "ANA DATA POL": [
+          5,
+          -3,
+          8
+        ],
+        "ANA DATA HCM": [
+          7,
+          -4,
+          11
+        ],
+        "ANA DATA SKILL": [
+          2,
+          -6,
+          8
+        ],
+        "ANA POL HCM": [
+          3,
+          -3,
+          6
+        ],
+        "ANA POL SKILL": [
+          1,
+          -1,
+          2
+        ],
+        "ANA HCM SKILL": [
+          2,
+          -3,
+          5
+        ],
+        "DATA POL HCM": [
+          1,
+          0,
+          1
+        ],
+        "DATA POL SKILL": [
+          1,
+          -3,
+          4
+        ],
+        "DATA HCM SKILL": [
+          3,
+          -4,
+          7
+        ],
+        "POL HCM SKILL": [
+          2,
+          -3,
+          5
+        ]
+      }
+    },
+    {
+      "worlds": 336,
+      "legs": 2688,
+      "per_cell": 672,
+      "per_subset_cell": 12,
+      "successes": {
+        "EE": 352,
+        "EL": 229,
+        "LE": 253,
+        "LL": 365
+      },
+      "effects_pp": [
+        18.30357,
+        -16.66667,
+        34.97024
+      ],
+      "positive": 55,
+      "zero": 0,
+      "negative": 1,
+      "strict": 35,
+      "opposite_strict": 1,
+      "median_interaction_pp": 33.33333,
+      "paired_seat_table": [
+        [
+          16,
+          8,
+          1
+        ],
+        [
+          68,
+          424,
+          7
+        ],
+        [
+          50,
+          84,
+          14
+        ]
+      ],
+      "strict_paired_seats": 50,
+      "opposite_strict_paired_seats": 1,
+      "subset_effect_counts": {
+        "BIO MAT ORG": [
+          -3,
+          -4,
+          1
+        ],
+        "BIO MAT ANA": [
+          3,
+          -4,
+          7
+        ],
+        "BIO MAT DATA": [
+          4,
+          0,
+          4
+        ],
+        "BIO MAT POL": [
+          0,
+          -2,
+          2
+        ],
+        "BIO MAT HCM": [
+          2,
+          -2,
+          4
+        ],
+        "BIO MAT SKILL": [
+          3,
+          -6,
+          9
+        ],
+        "BIO ORG ANA": [
+          1,
+          -2,
+          3
+        ],
+        "BIO ORG DATA": [
+          2,
+          -4,
+          6
+        ],
+        "BIO ORG POL": [
+          3,
+          -1,
+          4
+        ],
+        "BIO ORG HCM": [
+          5,
+          1,
+          4
+        ],
+        "BIO ORG SKILL": [
+          0,
+          -2,
+          2
+        ],
+        "BIO ANA DATA": [
+          4,
+          -4,
+          8
+        ],
+        "BIO ANA POL": [
+          2,
+          0,
+          2
+        ],
+        "BIO ANA HCM": [
+          1,
+          -2,
+          3
+        ],
+        "BIO ANA SKILL": [
+          1,
+          -5,
+          6
+        ],
+        "BIO DATA POL": [
+          2,
+          -1,
+          3
+        ],
+        "BIO DATA HCM": [
+          0,
+          -1,
+          1
+        ],
+        "BIO DATA SKILL": [
+          2,
+          -1,
+          3
+        ],
+        "BIO POL HCM": [
+          3,
+          -1,
+          4
+        ],
+        "BIO POL SKILL": [
+          0,
+          -7,
+          7
+        ],
+        "BIO HCM SKILL": [
+          2,
+          -3,
+          5
+        ],
+        "MAT ORG ANA": [
+          -1,
+          -3,
+          2
+        ],
+        "MAT ORG DATA": [
+          6,
+          -2,
+          8
+        ],
+        "MAT ORG POL": [
+          1,
+          -1,
+          2
+        ],
+        "MAT ORG HCM": [
+          3,
+          -1,
+          4
+        ],
+        "MAT ORG SKILL": [
+          1,
+          -1,
+          2
+        ],
+        "MAT ANA DATA": [
+          2,
+          -2,
+          4
+        ],
+        "MAT ANA POL": [
+          3,
+          0,
+          3
+        ],
+        "MAT ANA HCM": [
+          4,
+          1,
+          3
+        ],
+        "MAT ANA SKILL": [
+          2,
+          -5,
+          7
+        ],
+        "MAT DATA POL": [
+          4,
+          -4,
+          8
+        ],
+        "MAT DATA HCM": [
+          2,
+          -4,
+          6
+        ],
+        "MAT DATA SKILL": [
+          5,
+          -4,
+          9
+        ],
+        "MAT POL HCM": [
+          -2,
+          1,
+          -3
+        ],
+        "MAT POL SKILL": [
+          6,
+          -1,
+          7
+        ],
+        "MAT HCM SKILL": [
+          -1,
+          -3,
+          2
+        ],
+        "ORG ANA DATA": [
+          2,
+          1,
+          1
+        ],
+        "ORG ANA POL": [
+          0,
+          -3,
+          3
+        ],
+        "ORG ANA HCM": [
+          3,
+          0,
+          3
+        ],
+        "ORG ANA SKILL": [
+          -1,
+          -2,
+          1
+        ],
+        "ORG DATA POL": [
+          2,
+          -1,
+          3
+        ],
+        "ORG DATA HCM": [
+          2,
+          -6,
+          8
+        ],
+        "ORG DATA SKILL": [
+          1,
+          -3,
+          4
+        ],
+        "ORG POL HCM": [
+          2,
+          -3,
+          5
+        ],
+        "ORG POL SKILL": [
+          1,
+          -3,
+          4
+        ],
+        "ORG HCM SKILL": [
+          2,
+          -4,
+          6
+        ],
+        "ANA DATA POL": [
+          3,
+          -2,
+          5
+        ],
+        "ANA DATA HCM": [
+          2,
+          -1,
+          3
+        ],
+        "ANA DATA SKILL": [
+          4,
+          -2,
+          6
+        ],
+        "ANA POL HCM": [
+          3,
+          0,
+          3
+        ],
+        "ANA POL SKILL": [
+          5,
+          -3,
+          8
+        ],
+        "ANA HCM SKILL": [
+          5,
+          -1,
+          6
+        ],
+        "DATA POL HCM": [
+          2,
+          1,
+          1
+        ],
+        "DATA POL SKILL": [
+          4,
+          -2,
+          6
+        ],
+        "DATA HCM SKILL": [
+          3,
+          0,
+          3
+        ],
+        "POL HCM SKILL": [
+          6,
+          2,
+          4
+        ]
+      }
+    }
+  ],
+  "fresh_pooled": {
+    "worlds": 1008,
+    "legs": 8064,
+    "per_cell": 2016,
+    "per_subset_cell": 36,
+    "successes": {
+      "EE": 1092,
+      "EL": 694,
+      "LE": 742,
+      "LL": 1129
+    },
+    "effects_pp": [
+      19.74206,
+      -19.19643,
+      38.93849
+    ],
+    "positive": 56,
+    "zero": 0,
+    "negative": 0,
+    "strict": 54,
+    "opposite_strict": 0,
+    "median_interaction_pp": 38.88889,
+    "paired_seat_table": [
+      [
+        43,
+        24,
+        2
+      ],
+      [
+        235,
+        1224,
+        21
+      ],
+      [
+        163,
+        273,
+        31
+      ]
+    ],
+    "strict_paired_seats": 163,
+    "opposite_strict_paired_seats": 2,
+    "subset_effect_counts": {
+      "BIO MAT ORG": [
+        1,
+        -6,
+        7
+      ],
+      "BIO MAT ANA": [
+        5,
+        -6,
+        11
+      ],
+      "BIO MAT DATA": [
+        5,
+        -4,
+        9
+      ],
+      "BIO MAT POL": [
+        0,
+        -2,
+        2
+      ],
+      "BIO MAT HCM": [
+        5,
+        -7,
+        12
+      ],
+      "BIO MAT SKILL": [
+        6,
+        -11,
+        17
+      ],
+      "BIO ORG ANA": [
+        4,
+        -9,
+        13
+      ],
+      "BIO ORG DATA": [
+        5,
+        -6,
+        11
+      ],
+      "BIO ORG POL": [
+        7,
+        -6,
+        13
+      ],
+      "BIO ORG HCM": [
+        10,
+        -9,
+        19
+      ],
+      "BIO ORG SKILL": [
+        3,
+        -8,
+        11
+      ],
+      "BIO ANA DATA": [
+        9,
+        -7,
+        16
+      ],
+      "BIO ANA POL": [
+        9,
+        -5,
+        14
+      ],
+      "BIO ANA HCM": [
+        10,
+        -7,
+        17
+      ],
+      "BIO ANA SKILL": [
+        9,
+        -10,
+        19
+      ],
+      "BIO DATA POL": [
+        8,
+        -8,
+        16
+      ],
+      "BIO DATA HCM": [
+        5,
+        -2,
+        7
+      ],
+      "BIO DATA SKILL": [
+        7,
+        -7,
+        14
+      ],
+      "BIO POL HCM": [
+        5,
+        -5,
+        10
+      ],
+      "BIO POL SKILL": [
+        8,
+        -12,
+        20
+      ],
+      "BIO HCM SKILL": [
+        4,
+        -9,
+        13
+      ],
+      "MAT ORG ANA": [
+        1,
+        -11,
+        12
+      ],
+      "MAT ORG DATA": [
+        15,
+        -6,
+        21
+      ],
+      "MAT ORG POL": [
+        7,
+        -7,
+        14
+      ],
+      "MAT ORG HCM": [
+        5,
+        -4,
+        9
+      ],
+      "MAT ORG SKILL": [
+        3,
+        -3,
+        6
+      ],
+      "MAT ANA DATA": [
+        11,
+        -7,
+        18
+      ],
+      "MAT ANA POL": [
+        10,
+        -5,
+        15
+      ],
+      "MAT ANA HCM": [
+        11,
+        -7,
+        18
+      ],
+      "MAT ANA SKILL": [
+        8,
+        -10,
+        18
+      ],
+      "MAT DATA POL": [
+        9,
+        -14,
+        23
+      ],
+      "MAT DATA HCM": [
+        10,
+        -8,
+        18
+      ],
+      "MAT DATA SKILL": [
+        10,
+        -6,
+        16
+      ],
+      "MAT POL HCM": [
+        6,
+        -1,
+        7
+      ],
+      "MAT POL SKILL": [
+        12,
+        -1,
+        13
+      ],
+      "MAT HCM SKILL": [
+        3,
+        -10,
+        13
+      ],
+      "ORG ANA DATA": [
+        8,
+        -2,
+        10
+      ],
+      "ORG ANA POL": [
+        6,
+        -5,
+        11
+      ],
+      "ORG ANA HCM": [
+        2,
+        -4,
+        6
+      ],
+      "ORG ANA SKILL": [
+        6,
+        -7,
+        13
+      ],
+      "ORG DATA POL": [
+        7,
+        -6,
+        13
+      ],
+      "ORG DATA HCM": [
+        8,
+        -15,
+        23
+      ],
+      "ORG DATA SKILL": [
+        7,
+        -8,
+        15
+      ],
+      "ORG POL HCM": [
+        4,
+        -11,
+        15
+      ],
+      "ORG POL SKILL": [
+        6,
+        -8,
+        14
+      ],
+      "ORG HCM SKILL": [
+        2,
+        -14,
+        16
+      ],
+      "ANA DATA POL": [
+        10,
+        -6,
+        16
+      ],
+      "ANA DATA HCM": [
+        15,
+        -9,
+        24
+      ],
+      "ANA DATA SKILL": [
+        9,
+        -12,
+        21
+      ],
+      "ANA POL HCM": [
+        9,
+        -9,
+        18
+      ],
+      "ANA POL SKILL": [
+        8,
+        -6,
+        14
+      ],
+      "ANA HCM SKILL": [
+        8,
+        -7,
+        15
+      ],
+      "DATA POL HCM": [
+        8,
+        1,
+        7
+      ],
+      "DATA POL SKILL": [
+        8,
+        -7,
+        15
+      ],
+      "DATA HCM SKILL": [
+        10,
+        -5,
+        15
+      ],
+      "POL HCM SKILL": [
+        11,
+        -1,
+        12
+      ]
+    }
+  },
+  "combined": {
+    "worlds": 1344,
+    "legs": 10752,
+    "per_cell": 2688,
+    "per_subset_cell": 48,
+    "successes": {
+      "EE": 1460,
+      "EL": 939,
+      "LE": 985,
+      "LL": 1501
+    },
+    "effects_pp": [
+      19.38244,
+      -19.19643,
+      38.57887
+    ],
+    "positive": 56,
+    "zero": 0,
+    "negative": 0,
+    "strict": 54,
+    "opposite_strict": 0,
+    "median_interaction_pp": 39.58333,
+    "paired_seat_table": [
+      [
+        59,
+        34,
+        2
+      ],
+      [
+        313,
+        1638,
+        26
+      ],
+      [
+        217,
+        354,
+        45
+      ]
+    ],
+    "strict_paired_seats": 217,
+    "opposite_strict_paired_seats": 2,
+    "subset_effect_counts": {
+      "BIO MAT ORG": [
+        0,
+        -10,
+        10
+      ],
+      "BIO MAT ANA": [
+        7,
+        -11,
+        18
+      ],
+      "BIO MAT DATA": [
+        7,
+        -7,
+        14
+      ],
+      "BIO MAT POL": [
+        3,
+        -4,
+        7
+      ],
+      "BIO MAT HCM": [
+        13,
+        -7,
+        20
+      ],
+      "BIO MAT SKILL": [
+        7,
+        -14,
+        21
+      ],
+      "BIO ORG ANA": [
+        3,
+        -12,
+        15
+      ],
+      "BIO ORG DATA": [
+        4,
+        -15,
+        19
+      ],
+      "BIO ORG POL": [
+        6,
+        -7,
+        13
+      ],
+      "BIO ORG HCM": [
+        10,
+        -11,
+        21
+      ],
+      "BIO ORG SKILL": [
+        8,
+        -12,
+        20
+      ],
+      "BIO ANA DATA": [
+        12,
+        -10,
+        22
+      ],
+      "BIO ANA POL": [
+        11,
+        -11,
+        22
+      ],
+      "BIO ANA HCM": [
+        7,
+        -11,
+        18
+      ],
+      "BIO ANA SKILL": [
+        11,
+        -12,
+        23
+      ],
+      "BIO DATA POL": [
+        12,
+        -10,
+        22
+      ],
+      "BIO DATA HCM": [
+        9,
+        -4,
+        13
+      ],
+      "BIO DATA SKILL": [
+        12,
+        -8,
+        20
+      ],
+      "BIO POL HCM": [
+        9,
+        -8,
+        17
+      ],
+      "BIO POL SKILL": [
+        10,
+        -15,
+        25
+      ],
+      "BIO HCM SKILL": [
+        6,
+        -11,
+        17
+      ],
+      "MAT ORG ANA": [
+        2,
+        -13,
+        15
+      ],
+      "MAT ORG DATA": [
+        19,
+        -7,
+        26
+      ],
+      "MAT ORG POL": [
+        13,
+        -8,
+        21
+      ],
+      "MAT ORG HCM": [
+        9,
+        -6,
+        15
+      ],
+      "MAT ORG SKILL": [
+        5,
+        -5,
+        10
+      ],
+      "MAT ANA DATA": [
+        14,
+        -14,
+        28
+      ],
+      "MAT ANA POL": [
+        13,
+        -8,
+        21
+      ],
+      "MAT ANA HCM": [
+        12,
+        -7,
+        19
+      ],
+      "MAT ANA SKILL": [
+        10,
+        -12,
+        22
+      ],
+      "MAT DATA POL": [
+        12,
+        -14,
+        26
+      ],
+      "MAT DATA HCM": [
+        12,
+        -6,
+        18
+      ],
+      "MAT DATA SKILL": [
+        16,
+        -5,
+        21
+      ],
+      "MAT POL HCM": [
+        5,
+        -5,
+        10
+      ],
+      "MAT POL SKILL": [
+        14,
+        -2,
+        16
+      ],
+      "MAT HCM SKILL": [
+        5,
+        -13,
+        18
+      ],
+      "ORG ANA DATA": [
+        11,
+        -4,
+        15
+      ],
+      "ORG ANA POL": [
+        9,
+        -9,
+        18
+      ],
+      "ORG ANA HCM": [
+        7,
+        -7,
+        14
+      ],
+      "ORG ANA SKILL": [
+        9,
+        -10,
+        19
+      ],
+      "ORG DATA POL": [
+        11,
+        -12,
+        23
+      ],
+      "ORG DATA HCM": [
+        8,
+        -15,
+        23
+      ],
+      "ORG DATA SKILL": [
+        8,
+        -11,
+        19
+      ],
+      "ORG POL HCM": [
+        5,
+        -14,
+        19
+      ],
+      "ORG POL SKILL": [
+        9,
+        -12,
+        21
+      ],
+      "ORG HCM SKILL": [
+        2,
+        -17,
+        19
+      ],
+      "ANA DATA POL": [
+        13,
+        -10,
+        23
+      ],
+      "ANA DATA HCM": [
+        15,
+        -8,
+        23
+      ],
+      "ANA DATA SKILL": [
+        9,
+        -11,
+        20
+      ],
+      "ANA POL HCM": [
+        13,
+        -9,
+        22
+      ],
+      "ANA POL SKILL": [
+        10,
+        -8,
+        18
+      ],
+      "ANA HCM SKILL": [
+        8,
+        -11,
+        19
+      ],
+      "DATA POL HCM": [
+        10,
+        2,
+        8
+      ],
+      "DATA POL SKILL": [
+        10,
+        -7,
+        17
+      ],
+      "DATA HCM SKILL": [
+        13,
+        -5,
+        18
+      ],
+      "POL HCM SKILL": [
+        13,
+        -3,
+        16
+      ]
+    }
+  },
+  "subset_stability": {
+    "positive": {
+      "original_and_fresh": 51,
+      "original_only": 0,
+      "fresh_only": 5,
+      "neither": 0,
+      "all_three_fresh_panels": 53,
+      "all_four_panels": 48
+    },
+    "strict": {
+      "original_and_fresh": 34,
+      "original_only": 1,
+      "fresh_only": 20,
+      "neither": 1,
+      "all_three_fresh_panels": 21,
+      "all_four_panels": 13
+    }
+  },
+  "fresh_paired_bootstrap_95": {
+    "resamples": 4000,
+    "seed": 731,
+    "strata": 336,
+    "worlds_per_stratum": 3,
+    "percentile_indices": [
+      100,
+      3899
+    ],
+    "intervals_pp": [
+      [
+        17.80754,
+        21.77579
+      ],
+      [
+        -20.98214,
+        -17.46032
+      ],
+      [
+        36.40873,
+        41.56746
+      ]
+    ]
+  },
+  "fresh_stratified_normal_95": {
+    "standard_errors_pp": [
+      1.2371,
+      1.118,
+      1.61115
+    ],
+    "intervals_pp": [
+      [
+        17.31739,
+        22.16673
+      ],
+      [
+        -21.38767,
+        -17.00519
+      ],
+      [
+        35.7807,
+        42.09629
+      ]
+    ]
+  }
+}

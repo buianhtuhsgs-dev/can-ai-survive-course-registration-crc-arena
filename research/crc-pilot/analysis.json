@@ -1,0 +1,235 @@
+{
+  "pilot": {
+    "by_policy_out_of_180": {
+      "adaptive": {
+        "alone": 178,
+        "queue": 178,
+        "reference": 147,
+        "shared": 146
+      },
+      "anchor": {
+        "alone": 168,
+        "queue": 168,
+        "reference": 121,
+        "shared": 123
+      },
+      "first": {
+        "alone": 106,
+        "queue": 106,
+        "reference": 68,
+        "shared": 70
+      },
+      "hybrid": {
+        "alone": 180,
+        "queue": 180,
+        "reference": 163,
+        "shared": 161
+      },
+      "planner": {
+        "alone": 180,
+        "queue": 180,
+        "reference": 156,
+        "shared": 153
+      },
+      "random": {
+        "alone": 98,
+        "queue": 99,
+        "reference": 70,
+        "shared": 73
+      },
+      "repair": {
+        "alone": 180,
+        "queue": 180,
+        "reference": 169,
+        "shared": 169
+      },
+      "reserve": {
+        "alone": 180,
+        "queue": 180,
+        "reference": 169,
+        "shared": 169
+      },
+      "static": {
+        "alone": 180,
+        "queue": 180,
+        "reference": 122,
+        "shared": 122
+      },
+      "support": {
+        "alone": 180,
+        "queue": 180,
+        "reference": 166,
+        "shared": 172
+      }
+    },
+    "effects_100x": {
+      "queue_minus_alone_completion": {
+        "estimate": 0.0556,
+        "ci95": [
+          0.0,
+          0.1667
+        ]
+      },
+      "shared_minus_queue_completion": {
+        "estimate": -15.1667,
+        "ci95": [
+          -17.9444,
+          -12.6667
+        ]
+      },
+      "shared_repair_minus_static_completion": {
+        "estimate": 26.1111,
+        "ci95": [
+          19.4444,
+          32.7778
+        ]
+      },
+      "shared_repair_minus_static_earned": {
+        "estimate": 6.8708,
+        "ci95": [
+          3.7713,
+          10.1907
+        ]
+      },
+      "alone_repair_minus_static_earned": {
+        "estimate": -5.8361,
+        "ci95": [
+          -7.0509,
+          -4.7315
+        ]
+      }
+    }
+  },
+  "followup": {
+    "by_policy_out_of_576": {
+      "early": {
+        "alone": 576,
+        "queue": 576,
+        "shared": 425
+      },
+      "late": {
+        "alone": 576,
+        "queue": 576,
+        "shared": 463
+      },
+      "repair": {
+        "alone": 576,
+        "queue": 576,
+        "shared": 525
+      }
+    },
+    "shared_only_by_supply_out_of_192": {
+      "0.88": {
+        "early": {
+          "shared": 89
+        },
+        "late": {
+          "shared": 116
+        },
+        "repair": {
+          "shared": 149
+        }
+      },
+      "1.08": {
+        "early": {
+          "shared": 151
+        },
+        "late": {
+          "shared": 161
+        },
+        "repair": {
+          "shared": 184
+        }
+      },
+      "1.46": {
+        "early": {
+          "shared": 185
+        },
+        "late": {
+          "shared": 186
+        },
+        "repair": {
+          "shared": 192
+        }
+      }
+    },
+    "counts_early_then_late": {
+      "11": 404,
+      "00": 92,
+      "01": 59,
+      "10": 21
+    },
+    "effects_100x": {
+      "early_minus_late_shared_completion": {
+        "estimate": -6.5972,
+        "ci95": [
+          -10.2431,
+          -3.125
+        ]
+      },
+      "alone_completion": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "queue_completion": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "shared_weighted_coverage": {
+        "estimate": 0.5413,
+        "ci95": [
+          -0.0919,
+          1.1949
+        ]
+      },
+      "shared_earned": {
+        "estimate": -5.0939,
+        "ci95": [
+          -7.4689,
+          -2.82
+        ]
+      },
+      "shared_completion_088": {
+        "estimate": -14.0625,
+        "ci95": [
+          -21.3542,
+          -6.25
+        ]
+      },
+      "shared_completion_108": {
+        "estimate": -5.2083,
+        "ci95": [
+          -10.9375,
+          0.5208
+        ]
+      },
+      "shared_completion_146": {
+        "estimate": -0.5208,
+        "ci95": [
+          -2.6042,
+          1.5625
+        ]
+      },
+      "completion_interaction_088_minus_146": {
+        "estimate": -13.5417,
+        "ci95": [
+          -21.3542,
+          -5.7292
+        ]
+      },
+      "repair_minus_early_shared_completion": {
+        "estimate": 17.3611,
+        "ci95": [
+          13.7153,
+          21.1806
+        ]
+      }
+    }
+  }
+}

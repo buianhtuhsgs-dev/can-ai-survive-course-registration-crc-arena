@@ -1,0 +1,14 @@
+{
+  "AB": {
+    "actors": 3264,
+    "order_diff": 3264,
+    "top_section_diff": 1418,
+    "top_course_diff": 875
+  },
+  "PQ": {
+    "actors": 3264,
+    "order_diff": 3264,
+    "top_section_diff": 3086,
+    "top_course_diff": 3086
+  }
+}

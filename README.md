@@ -20,6 +20,12 @@ Python 3.11+ · No dependencies or API key for the demo · [MIT](LICENSE) · Res
 
 ![Core results by decision clock](docs/core.svg)
 
+## Can changing the crowd change the winner?
+
+Two programs aimed for exactly the same timetable. One got all nine courses **188 times**. The other got them **187 times**. A tie, then? Only until you look at the other students. Moving three courses up the queue helped by 23.96 percentage points in one crowd and hurt by 23.44 in the other.
+
+The reversal faded when students chose courses according to their own needs and tastes. We kept that result too. [See the matched experiments, test a policy and check the numbers](research/README.md) · `python3 research/check_results.py`
+
 ## Try registration in a minute
 
 [Download the replay HTML](https://github.com/buianhtuhsgs-dev/can-ai-survive-course-registration-crc-arena/raw/refs/heads/main/examples/CRC_Replay.html) and open it locally, or generate it yourself with Python 3.11+.

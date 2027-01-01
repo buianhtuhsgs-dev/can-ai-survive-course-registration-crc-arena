@@ -1,0 +1,201 @@
+{
+  "primary": "Mean completion across E and L (larger is better). Exact ties share a rank.",
+  "units": "Rates in 0 to 1. Effects below in percentage points. Paired stratified bootstrap by world, 4000 draws.",
+  "entrants": {
+    "first": {
+      "worlds": 96,
+      "legs": 384,
+      "by_population": {
+        "E": {
+          "complete": 0.19270833333333334,
+          "coverage": 0.7870710784313726,
+          "earned": 0.06571614583333334,
+          "invalid_total": 0
+        },
+        "L": {
+          "complete": 0.22395833333333334,
+          "coverage": 0.850796568627451,
+          "earned": 0.07501302083333333,
+          "invalid_total": 0
+        }
+      },
+      "mean_completion": 0.20833333333333334,
+      "worst_completion": 0.19270833333333334,
+      "E_minus_L_pp": -3.125,
+      "completed": {
+        "E": 37,
+        "L": 43
+      },
+      "actions": 13660
+    },
+    "early": {
+      "worlds": 96,
+      "legs": 384,
+      "by_population": {
+        "E": {
+          "complete": 0.578125,
+          "coverage": 0.9270833333333334,
+          "earned": 0.3386892361111111,
+          "invalid_total": 0
+        },
+        "L": {
+          "complete": 0.4010416666666667,
+          "coverage": 0.9022671568627451,
+          "earned": 0.2390407986111111,
+          "invalid_total": 0
+        }
+      },
+      "mean_completion": 0.48958333333333337,
+      "worst_completion": 0.4010416666666667,
+      "E_minus_L_pp": 17.708333333333332,
+      "completed": {
+        "E": 111,
+        "L": 77
+      },
+      "actions": 10121
+    },
+    "late": {
+      "worlds": 96,
+      "legs": 384,
+      "by_population": {
+        "E": {
+          "complete": 0.3385416666666667,
+          "coverage": 0.8186274509803921,
+          "earned": 0.19648871527777778,
+          "invalid_total": 0
+        },
+        "L": {
+          "complete": 0.6354166666666666,
+          "coverage": 0.9246323529411765,
+          "earned": 0.38174913194444443,
+          "invalid_total": 0
+        }
+      },
+      "mean_completion": 0.48697916666666663,
+      "worst_completion": 0.3385416666666667,
+      "E_minus_L_pp": -29.687499999999993,
+      "completed": {
+        "E": 65,
+        "L": 122
+      },
+      "actions": 10240
+    },
+    "repair": {
+      "worlds": 96,
+      "legs": 384,
+      "by_population": {
+        "E": {
+          "complete": 0.7239583333333334,
+          "coverage": 0.9589460784313726,
+          "earned": 0.3526649305555556,
+          "invalid_total": 0
+        },
+        "L": {
+          "complete": 0.6614583333333334,
+          "coverage": 0.9537377450980392,
+          "earned": 0.30194878472222225,
+          "invalid_total": 0
+        }
+      },
+      "mean_completion": 0.6927083333333334,
+      "worst_completion": 0.6614583333333334,
+      "E_minus_L_pp": 6.25,
+      "completed": {
+        "E": 139,
+        "L": 127
+      },
+      "actions": 7707
+    },
+    "guest:make": {
+      "worlds": 96,
+      "legs": 384,
+      "by_population": {
+        "E": {
+          "complete": 0.7916666666666666,
+          "coverage": 0.9681372549019608,
+          "earned": 0.2601085069444445,
+          "invalid_total": 0
+        },
+        "L": {
+          "complete": 0.796875,
+          "coverage": 0.9662990196078431,
+          "earned": 0.25111979166666665,
+          "invalid_total": 0
+        }
+      },
+      "mean_completion": 0.7942708333333333,
+      "worst_completion": 0.7916666666666666,
+      "E_minus_L_pp": -0.520833333333337,
+      "completed": {
+        "E": 152,
+        "L": 153
+      },
+      "actions": 6929
+    }
+  },
+  "percent_or_pp": {
+    "first": {
+      "estimate": 20.8333,
+      "ci95": [
+        15.1042,
+        26.8229
+      ]
+    },
+    "early": {
+      "estimate": 48.9583,
+      "ci95": [
+        43.75,
+        54.1667
+      ]
+    },
+    "late": {
+      "estimate": 48.6979,
+      "ci95": [
+        43.75,
+        53.3854
+      ]
+    },
+    "repair": {
+      "estimate": 69.2708,
+      "ci95": [
+        64.0625,
+        74.2188
+      ]
+    },
+    "guest:make": {
+      "estimate": 79.4271,
+      "ci95": [
+        74.4792,
+        84.1146
+      ]
+    },
+    "interaction": {
+      "estimate": 47.3958,
+      "ci95": [
+        38.0208,
+        56.7708
+      ]
+    },
+    "early_minus_late_crowd_E": {
+      "estimate": 23.9583,
+      "ci95": [
+        16.6667,
+        30.7292
+      ]
+    },
+    "early_minus_late_crowd_L": {
+      "estimate": -23.4375,
+      "ci95": [
+        -30.2083,
+        -16.6667
+      ]
+    },
+    "guest_minus_repair": {
+      "estimate": 10.1562,
+      "ci95": [
+        7.0312,
+        13.5417
+      ]
+    }
+  }
+}

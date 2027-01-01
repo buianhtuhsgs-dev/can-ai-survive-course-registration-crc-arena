@@ -1,0 +1,292 @@
+{
+  "scope": "Post hoc sensitivity on the original 96 exam worlds. Replace only the direct rival.",
+  "rival": "support",
+  "balanced_per_profile": 16,
+  "worlds": 96,
+  "added_legs": 1920,
+  "units": "Rates in 0 to 1. Effects below in percentage points. Paired stratified bootstrap by world, 4000 draws.",
+  "entrants": {
+    "first": {
+      "worlds": 96,
+      "legs": 384,
+      "by_population": {
+        "E": {
+          "complete": 0.18229166666666666,
+          "coverage": 0.7784926470588235,
+          "earned": 0.06138888888888889,
+          "invalid_total": 0
+        },
+        "L": {
+          "complete": 0.22395833333333334,
+          "coverage": 0.8504901960784313,
+          "earned": 0.07461805555555556,
+          "invalid_total": 0
+        }
+      },
+      "mean_completion": 0.203125,
+      "worst_completion": 0.18229166666666666,
+      "E_minus_L_pp": -4.166666666666669,
+      "completed": {
+        "E": 35,
+        "L": 43
+      },
+      "actions": 13740
+    },
+    "early": {
+      "worlds": 96,
+      "legs": 384,
+      "by_population": {
+        "E": {
+          "complete": 0.578125,
+          "coverage": 0.9319852941176471,
+          "earned": 0.34042100694444444,
+          "invalid_total": 0
+        },
+        "L": {
+          "complete": 0.4114583333333333,
+          "coverage": 0.9047181372549019,
+          "earned": 0.24698784722222222,
+          "invalid_total": 0
+        }
+      },
+      "mean_completion": 0.49479166666666663,
+      "worst_completion": 0.4114583333333333,
+      "E_minus_L_pp": 16.666666666666668,
+      "completed": {
+        "E": 111,
+        "L": 79
+      },
+      "actions": 10023
+    },
+    "late": {
+      "worlds": 96,
+      "legs": 384,
+      "by_population": {
+        "E": {
+          "complete": 0.359375,
+          "coverage": 0.8302696078431372,
+          "earned": 0.20524739583333335,
+          "invalid_total": 0
+        },
+        "L": {
+          "complete": 0.6510416666666666,
+          "coverage": 0.9280024509803921,
+          "earned": 0.3908506944444444,
+          "invalid_total": 0
+        }
+      },
+      "mean_completion": 0.5052083333333333,
+      "worst_completion": 0.359375,
+      "E_minus_L_pp": -29.166666666666664,
+      "completed": {
+        "E": 69,
+        "L": 125
+      },
+      "actions": 10039
+    },
+    "repair": {
+      "worlds": 96,
+      "legs": 384,
+      "by_population": {
+        "E": {
+          "complete": 0.7291666666666666,
+          "coverage": 0.9577205882352942,
+          "earned": 0.35442708333333334,
+          "invalid_total": 0
+        },
+        "L": {
+          "complete": 0.6510416666666666,
+          "coverage": 0.9549632352941176,
+          "earned": 0.3007682291666667,
+          "invalid_total": 0
+        }
+      },
+      "mean_completion": 0.6901041666666666,
+      "worst_completion": 0.6510416666666666,
+      "E_minus_L_pp": 7.8125,
+      "completed": {
+        "E": 140,
+        "L": 125
+      },
+      "actions": 7715
+    },
+    "guest:make": {
+      "worlds": 96,
+      "legs": 384,
+      "by_population": {
+        "E": {
+          "complete": 0.8020833333333334,
+          "coverage": 0.96875,
+          "earned": 0.2637803819444445,
+          "invalid_total": 0
+        },
+        "L": {
+          "complete": 0.8229166666666666,
+          "coverage": 0.9702818627450981,
+          "earned": 0.26114583333333335,
+          "invalid_total": 0
+        }
+      },
+      "mean_completion": 0.8125,
+      "worst_completion": 0.8020833333333334,
+      "E_minus_L_pp": -2.083333333333326,
+      "completed": {
+        "E": 154,
+        "L": 158
+      },
+      "actions": 6745
+    }
+  },
+  "support_percent_or_pp": {
+    "first": {
+      "estimate": 20.3125,
+      "ci95": [
+        14.8438,
+        26.0417
+      ]
+    },
+    "early": {
+      "estimate": 49.4792,
+      "ci95": [
+        44.0104,
+        55.2083
+      ]
+    },
+    "late": {
+      "estimate": 50.5208,
+      "ci95": [
+        45.0521,
+        55.9896
+      ]
+    },
+    "repair": {
+      "estimate": 69.0104,
+      "ci95": [
+        63.5417,
+        74.2188
+      ]
+    },
+    "guest:make": {
+      "estimate": 81.25,
+      "ci95": [
+        76.3021,
+        85.9375
+      ]
+    },
+    "interaction": {
+      "estimate": 45.8333,
+      "ci95": [
+        35.9375,
+        55.2083
+      ]
+    },
+    "early_minus_late_crowd_E": {
+      "estimate": 21.875,
+      "ci95": [
+        14.5833,
+        29.1667
+      ]
+    },
+    "early_minus_late_crowd_L": {
+      "estimate": -23.9583,
+      "ci95": [
+        -31.25,
+        -17.1875
+      ]
+    },
+    "guest_minus_repair": {
+      "estimate": 12.2396,
+      "ci95": [
+        8.5938,
+        15.8854
+      ]
+    }
+  },
+  "support_minus_planner_pp": {
+    "first": {
+      "estimate": -0.5208,
+      "ci95": [
+        -1.8229,
+        0.5208
+      ]
+    },
+    "early": {
+      "estimate": 0.5208,
+      "ci95": [
+        -1.3021,
+        2.3438
+      ]
+    },
+    "late": {
+      "estimate": 1.8229,
+      "ci95": [
+        -0.2604,
+        3.9062
+      ]
+    },
+    "repair": {
+      "estimate": -0.2604,
+      "ci95": [
+        -2.0833,
+        1.8229
+      ]
+    },
+    "guest:make": {
+      "estimate": 1.8229,
+      "ci95": [
+        -0.5208,
+        4.1667
+      ]
+    },
+    "interaction": {
+      "estimate": -1.5625,
+      "ci95": [
+        -7.2917,
+        4.6875
+      ]
+    },
+    "early_minus_late_crowd_E": {
+      "estimate": -2.0833,
+      "ci95": [
+        -6.7708,
+        2.6042
+      ]
+    },
+    "early_minus_late_crowd_L": {
+      "estimate": -0.5208,
+      "ci95": [
+        -4.1667,
+        3.125
+      ]
+    },
+    "guest_minus_repair": {
+      "estimate": 2.0833,
+      "ci95": [
+        -0.7812,
+        4.9479
+      ]
+    }
+  },
+  "flips": {
+    "first": {
+      "support_only": 2,
+      "planner_only": 4
+    },
+    "early": {
+      "support_only": 7,
+      "planner_only": 5
+    },
+    "late": {
+      "support_only": 12,
+      "planner_only": 5
+    },
+    "repair": {
+      "support_only": 8,
+      "planner_only": 9
+    },
+    "guest:make": {
+      "support_only": 13,
+      "planner_only": 6
+    }
+  }
+}

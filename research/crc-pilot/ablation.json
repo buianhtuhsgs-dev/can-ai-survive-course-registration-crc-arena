@@ -1,0 +1,17 @@
+{
+  "scope": "Post hoc. Retains current free counts, heat, repair, and feasible-set logic.",
+  "intervention": "Remove only the learned block tilt and per-course growth terms from the demand factor.",
+  "worlds": 96,
+  "legs": 384,
+  "original": 305,
+  "without_trend": 296,
+  "original_only": 16,
+  "ablated_only": 7,
+  "original_minus_ablated_pp": {
+    "estimate": 2.3438,
+    "ci95": [
+      0.0,
+      4.6875
+    ]
+  }
+}

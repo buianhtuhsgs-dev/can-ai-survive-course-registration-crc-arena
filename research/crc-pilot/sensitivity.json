@@ -1,0 +1,46 @@
+{
+  "out_of_192": {
+    "shuffle": {
+      "early": 82,
+      "late": 117
+    },
+    "early": {
+      "early": 111,
+      "late": 29
+    },
+    "late": {
+      "early": 47,
+      "late": 132
+    }
+  },
+  "early_minus_late_pp": {
+    "shuffle": {
+      "estimate": -18.2292,
+      "ci95": [
+        -25.0,
+        -11.4583
+      ]
+    },
+    "early": {
+      "estimate": 42.7083,
+      "ci95": [
+        36.4583,
+        49.4792
+      ]
+    },
+    "late": {
+      "estimate": -44.2708,
+      "ci95": [
+        -51.5625,
+        -36.9792
+      ]
+    },
+    "early_vs_late_interaction": {
+      "estimate": 86.9792,
+      "ci95": [
+        76.0417,
+        97.9167
+      ]
+    }
+  }
+}

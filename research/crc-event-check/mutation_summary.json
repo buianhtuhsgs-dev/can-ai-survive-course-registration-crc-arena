@@ -1,0 +1,14 @@
+{
+  "case": [
+    "scarce",
+    1081370216984242658089492607926633333
+  ],
+  "edits": {
+    "wrong arrival time": "rejected",
+    "wrong commit time": "rejected",
+    "lost reply reported as success": "rejected",
+    "wrong cached snapshot time": "rejected",
+    "wrong cancellation": "rejected",
+    "extra background holding": "rejected"
+  }
+}

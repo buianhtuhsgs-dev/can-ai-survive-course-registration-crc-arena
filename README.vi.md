@@ -12,6 +12,12 @@ Sau một hồi cố chứng minh mình không phải robot, tôi quyết địn
 
 [Chạy ngay](#chạy-ngay) · [Tải bản xem lại trận đấu](https://github.com/buianhtuhsgs-dev/can-ai-survive-course-registration-crc-arena/raw/refs/heads/main/examples/CRC_Replay.html) · [Đọc Perspective](docs/PERSPECTIVE.vi.md) · [Thêm bài thi](CONTRIBUTING.vi.md) · [English](README.md)
 
+## Có 188 lần đủ môn, đối thủ có 187. Hòa nhé?
+
+Khoan. Hai chương trình nhắm đúng một thời khóa biểu. Đưa ba môn lên trước giúp tăng 23,96 điểm phần trăm ở một đám đông và làm giảm 23,44 điểm ở đám đông còn lại.
+
+Khi từng người chọn theo nhu cầu và sở thích riêng, hai cách lập kế hoạch cá nhân không còn cho thấy đảo hạng rõ ràng. Chúng tôi giữ cả kết quả đó. [Xem thí nghiệm, thử chiến lược và kiểm tra số liệu](research/README.md) · `python3 research/check_results.py`
+
 ## Nếu cả lớp đều có AI, ai được học Giải tích 2?
 
 Người ra đề có lý do để tìm những câu mà hai mô hình trả lời khác nhau. Còn tôi thì có việc gì, tôi hỏi việc ấy. Nếu năm điểm vừa tăng đều nằm ở những câu tôi chẳng bao giờ hỏi, tôi có thể không nhận ra AI của mình vừa được nâng cấp.

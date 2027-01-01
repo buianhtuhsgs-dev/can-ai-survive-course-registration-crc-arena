@@ -1,0 +1,49 @@
+{
+  "legs": 384,
+  "worlds": 96,
+  "metric": "Crowd classification percent. Half credit for ties or missing snapshots.",
+  "timing": "index 0 is opening, 1 to 3 are first fresh snapshots after sync or login, earlier failures retained",
+  "ties_including_missing": [
+    384,
+    55,
+    4,
+    1
+  ],
+  "missing": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "accuracy": [
+    {
+      "estimate": 50.0,
+      "ci95": [
+        50.0,
+        50.0
+      ]
+    },
+    {
+      "estimate": 70.9635,
+      "ci95": [
+        67.7083,
+        74.0885
+      ]
+    },
+    {
+      "estimate": 90.625,
+      "ci95": [
+        87.7604,
+        93.3594
+      ]
+    },
+    {
+      "estimate": 93.099,
+      "ci95": [
+        90.1042,
+        95.8333
+      ]
+    }
+  ],
+  "complete": 0
+}

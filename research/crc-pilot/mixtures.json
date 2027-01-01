@@ -1,0 +1,104 @@
+{
+  "out_of_192": {
+    "0_native": {
+      "early": 96,
+      "late": 95
+    },
+    "8_early": {
+      "early": 106,
+      "late": 76
+    },
+    "8_late": {
+      "early": 92,
+      "late": 108
+    },
+    "17_early": {
+      "early": 105,
+      "late": 60
+    },
+    "17_late": {
+      "early": 82,
+      "late": 117
+    },
+    "26_early": {
+      "early": 112,
+      "late": 45
+    },
+    "26_late": {
+      "early": 65,
+      "late": 126
+    }
+  },
+  "early_minus_late_and_interactions_pp": {
+    "0_native": {
+      "estimate": 0.5208,
+      "ci95": [
+        -6.7708,
+        7.2917
+      ]
+    },
+    "8_early": {
+      "estimate": 15.625,
+      "ci95": [
+        8.8542,
+        22.3958
+      ]
+    },
+    "8_late": {
+      "estimate": -8.3333,
+      "ci95": [
+        -16.1458,
+        -0.5208
+      ]
+    },
+    "17_early": {
+      "estimate": 23.4375,
+      "ci95": [
+        16.1458,
+        30.7292
+      ]
+    },
+    "17_late": {
+      "estimate": -18.2292,
+      "ci95": [
+        -25.0,
+        -11.4583
+      ]
+    },
+    "26_early": {
+      "estimate": 34.8958,
+      "ci95": [
+        28.6458,
+        41.1458
+      ]
+    },
+    "26_late": {
+      "estimate": -31.7708,
+      "ci95": [
+        -39.0625,
+        -25.0
+      ]
+    },
+    "8_interaction": {
+      "estimate": 23.9583,
+      "ci95": [
+        15.625,
+        32.2917
+      ]
+    },
+    "17_interaction": {
+      "estimate": 41.6667,
+      "ci95": [
+        33.3333,
+        50.0
+      ]
+    },
+    "26_interaction": {
+      "estimate": 66.6667,
+      "ci95": [
+        57.2917,
+        76.0417
+      ]
+    }
+  }
+}
