@@ -1,0 +1,11 @@
+A = hybrid    B = planner    step = 300 ms
+Core: worlds=150 legs=300  A W/D/L=[119, 104, 77] points=57.00%
+  Paired stratified bootstrap 95%=[52.67%, 61.17%]
+  calm=48.0% churn=50.0% outage=46.0% rush=67.0% scarce=58.0% shift=73.0%
+  A: all=91.67% coverage=98.90% earned=50.81% all legs per world=84.67% invalid/leg=0.00 faults=0 charged_ms/leg=4200
+  B: all=82.67% coverage=98.43% earned=44.83% all legs per world=74.00% invalid/leg=0.00 faults=0 charged_ms/leg=5022
+Transfer: worlds=50 legs=100  A W/D/L=[46, 18, 36] points=55.00%
+  Paired stratified bootstrap 95%=[48.00%, 62.50%]
+  compressed=56.0% mixed=54.0%
+  A: all=82.00% coverage=97.59% earned=42.15% all legs per world=68.00% invalid/leg=0.00 faults=0 charged_ms/leg=4878
+  B: all=85.00% coverage=98.12% earned=41.61% all legs per world=74.00% invalid/leg=0.00 faults=0 charged_ms/leg=4734

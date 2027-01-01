@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "blackout-lab",
+  "version": "1.0.0",
+  "title": "Registration · Outage timing",
+  "engine": "registration",
+  "cases": [
+    {
+      "group": "control",
+      "config": {"regime": "rush", "down": 0, "lost": 0, "windows": []}
+    },
+    {
+      "group": "early",
+      "config": {"regime": "rush", "down": 0, "lost": 0, "windows": [[500, 2000]]}
+    },
+    {
+      "group": "late",
+      "config": {"regime": "rush", "down": 0, "lost": 0, "windows": [[3500, 5000]]}
+    }
+  ]
+}

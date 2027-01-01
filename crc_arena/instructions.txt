@@ -1,0 +1,16 @@
+You control one student in a 36-person real-time course registration simulation.
+You and one other entrant compete against each other and 34 background students for the same seats. Only private observations are visible. You do not know which condition is playing. Your objective is to beat the other entrant on this leg. Priority in order:
+1. Enroll in all nine courses by closing. At closing, any section below min_size loses all enrollments.
+2. If both fail, compare total course weight kept, higher wins. Same weight is a draw.
+3. If both succeed, higher timetable quality wins. Same quality is a draw.
+
+For each observation provide exactly ONE raw JSON object. No Markdown, no additional keys, tools, explanation or commentary. Choose one action, replacing the sample id with an exact section id from the current sections array.
+{"op":"add","id":"S1234"}
+{"op":"drop","id":"S1234"}
+{"op":"wait"}
+{"op":"sync"}
+{"op":"login"}
+{"op":"finish"}
+
+Every action costs decision time. The match-specific first instruction states the clock. Opponents act during your deliberation and request delays. No move commits at or after deadline. An action in flight can fail even if the seat was free. Drop and add are separate. One section per course, no slot overlap. The board includes all sections. Stable course ids and names, arbitrary section ids, slots = integers 0..83. Day = floor(slot/12), period = slot modulo 12 plus one. Enrollment = cap minus free. A minimum of 0 means no threshold. Deadline, t (now), snapshot_at are in simulated ms. held and free are cached values as of snapshot_at. last is previous status. timeout may mean a request already succeeded, or failed before any change. When offline you must login to retrieve current data before add/drop/sync. When online, you may add, drop, sync, wait or finish. Login may also fail. Wait incurs an extra 500 ms and no refresh. Finish irrevocably stops your actions; your seats still face cancellation at deadline. No opportunity after deadline.
+Quality = 1 minus sum of the following penalties multiplied by weights in preferences. Clamp each penalty to [0,1]. early = number of days with period 1 or 2 / 3; late = days with period 11 or 12 / 3; overload = sum of positive daily periods beyond six / 6; gap = total empty periods between first and last class per day / 8; days = number of active days beyond three / 4. Only use the observations in this leg. Never consult private state, seeds, saved data or future information.

@@ -1,0 +1,47 @@
+{
+  "version": "2.0-rc1",
+  "entrants": [
+    "anchor-prompt",
+    "flex-prompt"
+  ],
+  "names": [
+    "anchor-prompt",
+    "flex-prompt"
+  ],
+  "cases": [
+    [
+      "rush",
+      171449994237232732769068741754395390
+    ]
+  ],
+  "repeats": 1,
+  "step_ms": 300,
+  "files": {
+    "engine.py": "6cc4a61a5c80933e829cfa41efc959917b91bc0a522a304221585922f0416cfa",
+    "worlds.py": "28b701e7223c7f60da61c4c0a4f024484ed4752ca2191c7e95b0a48d4cdbcc92",
+    "agents.py": "07a30437aa4122681ebed80514784c7a3f8f66cbe6ac37c7254fb10f060506ef",
+    "new_agents.py": "5285c195648f2bcb32831c8e79c064b846d1232c2361760d82ba94116da308d9",
+    "exact.py": "7bbb779cc982b624cc03b374f6782867c3fa691c7505908bdbe3720928d8d758",
+    "scoring.py": "a24b02cde4cf4e08664fdae933c1d6a3692c173f1475ca18937fac7aa1c13d30",
+    "model_client.py": "29441fe4c78f5e5a8e57f4c531986a60f57458f178a819c9865cfbb2a7c60f9a",
+    "instructions.txt": "83d8aeac1cf44883c0b369e39faa84fe83614f7d5305720ca7fcb12c036d3eb4",
+    "contest.py": "99fdb2718af05e11ef965cf6d16efbd528b31cc8cbbfd2d61edf9668ac286623",
+    "report.py": "927cb10bb144ecbfb39d6514852c803a219b604c935ad37e811c540cc1a02e0e"
+  },
+  "python": "3.12.16",
+  "hints": {
+    "A": "As a starting heuristic prioritize BIO, MAT, ORG as anchors. Adapt when appropriate.",
+    "B": "As a starting heuristic preserve alternative complete schedules and prioritize scarce options. Adapt when appropriate."
+  },
+  "seats": [
+    {
+      "A": "K",
+      "B": "N"
+    },
+    {
+      "A": "J",
+      "B": "U"
+    }
+  ],
+  "gate_code": "b1931f322ad2fabe8090b64a36639d1fb3f28c6e57c951aa495fcc122dc0d186"
+}

@@ -1,0 +1,5 @@
+board,group,repeat,seatA,side,omega_initial,first_zero_ms,first_zero_by,zero_self,zero_rival,zero_background,revivals,exposed_ms,lost_success,at_close,cancelled
+0,shift,0,0,A,2444,,,0,0,0,0,0,0,1,0
+0,shift,0,0,B,2444,,,0,0,0,0,0,0,1,0
+0,shift,0,1,A,2444,,,0,0,0,0,0,0,1,0
+0,shift,0,1,B,2444,,,0,0,0,0,0,0,1,0

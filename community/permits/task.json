@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "permits",
+  "version": "1.0.0",
+  "title": "Permits",
+  "engine": "custom",
+  "cases": [
+    {
+      "group": "standard",
+      "config": {
+        "rounds": 5,
+        "budget": 10
+      }
+    }
+  ]
+}

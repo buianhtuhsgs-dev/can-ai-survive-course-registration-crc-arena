@@ -1,0 +1,141 @@
+{
+  "commitment": "2636aea78d6072ec8ef1cc3342b4ef8578b2df57412581dd9158ca814b78d421",
+  "entrants": [
+    "hybrid",
+    "repair"
+  ],
+  "step_ms": 300,
+  "repeats": 1,
+  "aggregate": {
+    "legs": 450,
+    "held_changed": 102,
+    "coverage_changed": 39,
+    "earned_changed": 65,
+    "score_changed": 78,
+    "complete_with_b": 395,
+    "complete_without_b": 411,
+    "completion_changed": 26,
+    "incomplete_to_complete": 21,
+    "complete_to_incomplete": 5,
+    "boards": 225
+  },
+  "by_stratum": {
+    "churn": {
+      "legs": 50,
+      "held_changed": 14,
+      "coverage_changed": 1,
+      "earned_changed": 7,
+      "score_changed": 8,
+      "complete_with_b": 48,
+      "complete_without_b": 48,
+      "completion_changed": 0,
+      "incomplete_to_complete": 0,
+      "complete_to_incomplete": 0,
+      "boards": 25
+    },
+    "rush": {
+      "legs": 50,
+      "held_changed": 13,
+      "coverage_changed": 6,
+      "earned_changed": 13,
+      "score_changed": 13,
+      "complete_with_b": 44,
+      "complete_without_b": 48,
+      "completion_changed": 6,
+      "incomplete_to_complete": 5,
+      "complete_to_incomplete": 1,
+      "boards": 25
+    },
+    "calm": {
+      "legs": 50,
+      "held_changed": 4,
+      "coverage_changed": 0,
+      "earned_changed": 3,
+      "score_changed": 3,
+      "complete_with_b": 50,
+      "complete_without_b": 50,
+      "completion_changed": 0,
+      "incomplete_to_complete": 0,
+      "complete_to_incomplete": 0,
+      "boards": 25
+    },
+    "scarce": {
+      "legs": 50,
+      "held_changed": 17,
+      "coverage_changed": 9,
+      "earned_changed": 9,
+      "score_changed": 14,
+      "complete_with_b": 41,
+      "complete_without_b": 41,
+      "completion_changed": 4,
+      "incomplete_to_complete": 2,
+      "complete_to_incomplete": 2,
+      "boards": 25
+    },
+    "outage": {
+      "legs": 50,
+      "held_changed": 8,
+      "coverage_changed": 0,
+      "earned_changed": 6,
+      "score_changed": 6,
+      "complete_with_b": 49,
+      "complete_without_b": 49,
+      "completion_changed": 0,
+      "incomplete_to_complete": 0,
+      "complete_to_incomplete": 0,
+      "boards": 25
+    },
+    "mixed": {
+      "legs": 50,
+      "held_changed": 14,
+      "coverage_changed": 4,
+      "earned_changed": 7,
+      "score_changed": 8,
+      "complete_with_b": 40,
+      "complete_without_b": 43,
+      "completion_changed": 3,
+      "incomplete_to_complete": 3,
+      "complete_to_incomplete": 0,
+      "boards": 25
+    },
+    "threshold": {
+      "legs": 50,
+      "held_changed": 1,
+      "coverage_changed": 0,
+      "earned_changed": 1,
+      "score_changed": 1,
+      "complete_with_b": 50,
+      "complete_without_b": 50,
+      "completion_changed": 0,
+      "incomplete_to_complete": 0,
+      "complete_to_incomplete": 0,
+      "boards": 25
+    },
+    "compressed": {
+      "legs": 50,
+      "held_changed": 13,
+      "coverage_changed": 7,
+      "earned_changed": 9,
+      "score_changed": 10,
+      "complete_with_b": 42,
+      "complete_without_b": 46,
+      "completion_changed": 6,
+      "incomplete_to_complete": 5,
+      "complete_to_incomplete": 1,
+      "boards": 25
+    },
+    "shift": {
+      "legs": 50,
+      "held_changed": 18,
+      "coverage_changed": 12,
+      "earned_changed": 10,
+      "score_changed": 15,
+      "complete_with_b": 31,
+      "complete_without_b": 36,
+      "completion_changed": 7,
+      "incomplete_to_complete": 6,
+      "complete_to_incomplete": 1,
+      "boards": 25
+    }
+  }
+}

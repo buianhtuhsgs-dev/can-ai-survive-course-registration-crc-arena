@@ -1,0 +1,3 @@
+board,group,repeat,seatA,pointA,A_complete,A_coverage,A_quality,A_earned,A_actions,A_requests,A_timeouts,A_full,A_invalid,A_lost_cancel,A_think_ms,A_held,B_complete,B_coverage,B_quality,B_earned,B_actions,B_requests,B_timeouts,B_full,B_invalid,B_lost_cancel,B_think_ms,B_held
+0,rush,0,0,0.5,1,1.0,0.5675000000000001,0.5675000000000001,10,9,0,0,0,0,3000,S1301 S3612 S4115 S4286 S4607 S6090 S7316 S7492 S9358,1,1.0,0.5675,0.5675,10,9,0,0,0,0,3000,S1113 S2683 S2914 S3701 S4115 S6572 S7316 S7492 S9133
+0,rush,0,1,0.5,1,1.0,0.5675,0.5675,10,9,0,0,0,0,3000,S1113 S2683 S2914 S3701 S4115 S6572 S7316 S7492 S9133,1,1.0,0.5675000000000001,0.5675000000000001,10,9,0,0,0,0,3000,S1301 S1511 S3612 S4286 S4607 S6090 S6140 S7316 S9358

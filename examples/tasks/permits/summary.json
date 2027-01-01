@@ -1,0 +1,99 @@
+{
+  "task": "permits",
+  "version": "1.0.0",
+  "engine": "custom",
+  "pack_sha256": "35fd370a2324898d5be57da8a675b47cceff46845d0f42fd5274985e7c3ea661",
+  "commitment": "17442ea90f5f9a5e5afe1eae7e2441c37f99a4fbb4068253067b2cbace9d23b4",
+  "public_practice": true,
+  "entrants": [
+    "first",
+    "spend"
+  ],
+  "step_ms": 300,
+  "repeats": 1,
+  "score": [
+    "complete",
+    "wins",
+    "left"
+  ],
+  "bootstrap": {
+    "unit": "paired seed block",
+    "draws": 4000,
+    "seed": 731,
+    "minimum_blocks": 10,
+    "method": "percentile",
+    "level": 0.95
+  },
+  "overall": {
+    "blocks": 10,
+    "legs": 20,
+    "wdl": [
+      0,
+      0,
+      20
+    ],
+    "points_A": 0.0,
+    "points_A_ci95": [
+      0.0,
+      0.0
+    ],
+    "completion_delta": -1.0,
+    "completion_delta_ci95": [
+      -1.0,
+      -1.0
+    ],
+    "A": {
+      "complete": 0.0,
+      "all_legs_complete": 0,
+      "mean_metrics": {
+        "invalid": 0.0
+      },
+      "known_usage": {}
+    },
+    "B": {
+      "complete": 1.0,
+      "all_legs_complete": 1,
+      "mean_metrics": {
+        "invalid": 0.0
+      },
+      "known_usage": {}
+    }
+  },
+  "groups": {
+    "standard": {
+      "blocks": 10,
+      "legs": 20,
+      "wdl": [
+        0,
+        0,
+        20
+      ],
+      "points_A": 0.0,
+      "points_A_ci95": [
+        0.0,
+        0.0
+      ],
+      "completion_delta": -1.0,
+      "completion_delta_ci95": [
+        -1.0,
+        -1.0
+      ],
+      "A": {
+        "complete": 0.0,
+        "all_legs_complete": 0,
+        "mean_metrics": {
+          "invalid": 0.0
+        },
+        "known_usage": {}
+      },
+      "B": {
+        "complete": 1.0,
+        "all_legs_complete": 1,
+        "mean_metrics": {
+          "invalid": 0.0
+        },
+        "known_usage": {}
+      }
+    }
+  }
+}

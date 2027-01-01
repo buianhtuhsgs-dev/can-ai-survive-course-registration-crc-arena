@@ -1,0 +1,240 @@
+{
+  "version": "2.0.0-rc.2",
+  "names": [
+    "anchor",
+    "hybrid"
+  ],
+  "step_ms": 300,
+  "commitment": "250868854ae4ac9bb8cd32d8eec48b04d32234d2016a652df615a32987720212",
+  "repeats": 1,
+  "practice": true,
+  "audit": false,
+  "fault_free": true,
+  "bootstrap": {
+    "unit": "world",
+    "strata": "group",
+    "seed": 731,
+    "resamples": 4000,
+    "min_worlds_per_group": 10,
+    "confidence": 0.95,
+    "method": "percentile"
+  },
+  "tracks": {
+    "core": {
+      "worlds": 150,
+      "legs": 300,
+      "A": {
+        "actions": 6679,
+        "requests": 4795,
+        "timeouts": 392,
+        "full": 116,
+        "invalid": 0,
+        "lost_cancel": 4,
+        "think_ms": 2003700,
+        "complete": 0.6333333333333333,
+        "coverage": 0.956078431372549,
+        "earned": 0.3408055555555556,
+        "quality_if_complete": 0.5381140350877193,
+        "reliability": 0.5133333333333333,
+        "invalid_rate": 0.0,
+        "timeout_rate": 0.08175182481751825,
+        "faults": 0,
+        "fault_rate": 0.0,
+        "think_ms_per_leg": 6679.0
+      },
+      "B": {
+        "actions": 4386,
+        "requests": 3672,
+        "timeouts": 339,
+        "full": 83,
+        "invalid": 0,
+        "lost_cancel": 1,
+        "think_ms": 1315800,
+        "complete": 0.8933333333333333,
+        "coverage": 0.984313725490196,
+        "earned": 0.5132555555555556,
+        "quality_if_complete": 0.5745398009950249,
+        "reliability": 0.8,
+        "invalid_rate": 0.0,
+        "timeout_rate": 0.0923202614379085,
+        "faults": 0,
+        "fault_rate": 0.0,
+        "think_ms_per_leg": 4386.0
+      },
+      "groups": {
+        "calm": {
+          "worlds": 25,
+          "point_rate_A": 0.24,
+          "completion_delta": -0.12
+        },
+        "scarce": {
+          "worlds": 25,
+          "point_rate_A": 0.24,
+          "completion_delta": -0.36
+        },
+        "rush": {
+          "worlds": 25,
+          "point_rate_A": 0.08,
+          "completion_delta": -0.42
+        },
+        "outage": {
+          "worlds": 25,
+          "point_rate_A": 0.23,
+          "completion_delta": -0.22
+        },
+        "churn": {
+          "worlds": 25,
+          "point_rate_A": 0.15,
+          "completion_delta": -0.24
+        },
+        "shift": {
+          "worlds": 25,
+          "point_rate_A": 0.37,
+          "completion_delta": -0.2
+        }
+      },
+      "wins": 55,
+      "draws": 21,
+      "losses": 224,
+      "point_rate_A": 0.21833333333333332,
+      "completion_delta": -0.26,
+      "point_rate_A_ci95": [
+        0.17500000000000002,
+        0.2616666666666667
+      ],
+      "completion_delta_ci95": [
+        -0.32333333333333336,
+        -0.19999999999999998
+      ]
+    },
+    "transfer": {
+      "worlds": 50,
+      "legs": 100,
+      "A": {
+        "actions": 3048,
+        "requests": 2002,
+        "timeouts": 166,
+        "full": 44,
+        "invalid": 0,
+        "lost_cancel": 1,
+        "think_ms": 914400,
+        "complete": 0.35,
+        "coverage": 0.9305882352941176,
+        "earned": 0.16492500000000002,
+        "quality_if_complete": 0.47121428571428575,
+        "reliability": 0.2,
+        "invalid_rate": 0.0,
+        "timeout_rate": 0.08291708291708291,
+        "faults": 0,
+        "fault_rate": 0.0,
+        "think_ms_per_leg": 9144.0
+      },
+      "B": {
+        "actions": 1487,
+        "requests": 1246,
+        "timeouts": 122,
+        "full": 26,
+        "invalid": 0,
+        "lost_cancel": 1,
+        "think_ms": 446100,
+        "complete": 0.87,
+        "coverage": 0.9911764705882353,
+        "earned": 0.43861666666666665,
+        "quality_if_complete": 0.5041570881226054,
+        "reliability": 0.76,
+        "invalid_rate": 0.0,
+        "timeout_rate": 0.09791332263242375,
+        "faults": 0,
+        "fault_rate": 0.0,
+        "think_ms_per_leg": 4461.0
+      },
+      "groups": {
+        "compressed": {
+          "worlds": 25,
+          "point_rate_A": 0.22,
+          "completion_delta": -0.44
+        },
+        "mixed": {
+          "worlds": 25,
+          "point_rate_A": 0.14,
+          "completion_delta": -0.6
+        }
+      },
+      "wins": 15,
+      "draws": 6,
+      "losses": 79,
+      "point_rate_A": 0.18,
+      "completion_delta": -0.52,
+      "point_rate_A_ci95": [
+        0.11000000000000001,
+        0.255
+      ],
+      "completion_delta_ci95": [
+        -0.64,
+        -0.4
+      ]
+    },
+    "diagnostic": {
+      "worlds": 25,
+      "legs": 50,
+      "A": {
+        "actions": 944,
+        "requests": 673,
+        "timeouts": 14,
+        "full": 3,
+        "invalid": 0,
+        "lost_cancel": 23,
+        "think_ms": 283200,
+        "complete": 0.34,
+        "coverage": 0.9435294117647058,
+        "earned": 0.17513333333333334,
+        "quality_if_complete": 0.5150980392156863,
+        "reliability": 0.32,
+        "invalid_rate": 0.0,
+        "timeout_rate": 0.020802377414561663,
+        "faults": 0,
+        "fault_rate": 0.0,
+        "think_ms_per_leg": 5664.0
+      },
+      "B": {
+        "actions": 546,
+        "requests": 481,
+        "timeouts": 8,
+        "full": 4,
+        "invalid": 0,
+        "lost_cancel": 0,
+        "think_ms": 163800,
+        "complete": 0.98,
+        "coverage": 0.9941176470588236,
+        "earned": 0.4844,
+        "quality_if_complete": 0.49428571428571433,
+        "reliability": 0.96,
+        "invalid_rate": 0.0,
+        "timeout_rate": 0.016632016632016633,
+        "faults": 0,
+        "fault_rate": 0.0,
+        "think_ms_per_leg": 3276.0
+      },
+      "groups": {
+        "threshold": {
+          "worlds": 25,
+          "point_rate_A": 0.16,
+          "completion_delta": -0.64
+        }
+      },
+      "wins": 8,
+      "draws": 0,
+      "losses": 42,
+      "point_rate_A": 0.16,
+      "completion_delta": -0.64,
+      "point_rate_A_ci95": [
+        0.04,
+        0.3
+      ],
+      "completion_delta_ci95": [
+        -0.82,
+        -0.46
+      ]
+    }
+  }
+}

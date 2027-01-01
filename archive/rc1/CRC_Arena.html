@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="vi" xml:lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Hai AI tranh cùng một chỗ</title>
+  
+  
+  <style>
+  :root{color-scheme:light;--blue:#114e55;--ink:#1b3038;--dim:#4b6469;--border:#c6d9d6;--low:#ebf3f1;--paper:#fffefa}
+  *{box-sizing:border-box}html{scroll-padding:1.2em;background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,sans-serif}
+  body{margin:0 auto;max-width:1050px;padding:2.4rem clamp(15px,4vw,50px) 5rem}
+  header{padding:1.6em 0 1.3em;display:flex;flex-direction:column-reverse;border-top:5px solid var(--blue)}
+  h1,h2,h3{line-height:1.23;text-wrap:balance;color:var(--blue)}
+  h1{font-size:clamp(2.15em,6vw,3.65em);letter-spacing:-.045em;margin:.12em 0 .08em;font-weight:770}
+  h2{font-size:1.65em;letter-spacing:-.025em;margin:2.1em 0 .6em;padding-top:.9em;border-top:2px solid var(--border)}
+  h3{font-size:1.2em;margin:1.6em 0 .5em}
+  .subtitle{color:#915300;letter-spacing:.09em;text-transform:uppercase;font-size:.83em;font-weight:750;margin:0}
+  p{max-width:81ch;margin:.8em 0}
+  nav{border-block:1px solid var(--border);padding:.9em 0;font-size:.92em}
+  nav ul{margin:0;padding:0;list-style:none;columns:2;column-gap:1.7em}nav li{break-inside:avoid;padding:.2em 0}
+  a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#88a7aa}
+  blockquote{margin:1.2em 0;padding:.28em 1.15em;background:var(--low);border-left:4px solid var(--blue)}
+  li+li{margin-top:.35em}nav li+li{margin:0}
+  ol,ul{padding-left:1.4em}
+  th,td{padding:.6em .72em;border-bottom:1px solid var(--border);vertical-align:top}
+  th{font-weight:650;background:var(--blue);color:white}
+  .tableouter{max-width:100%;overflow:auto;margin:1.15em 0}
+  table{border-collapse:collapse;font-size:.9em;line-height:1.4;width:100%;font-variant-numeric:tabular-nums}
+  tr:nth-child(even){background:#f0f5f3}td:first-child{font-weight:610;color:var(--blue)}td{min-width:6.2em}td:nth-child(2):last-child{min-width:15em}
+  pre,code{font: .9em/1.5 ui-monospace,monospace;background:var(--low);border-radius:4px}
+  code{overflow-wrap:anywhere;padding:.07em .22em}
+  pre{overflow:auto;padding:1em;border-inline-start:3px solid #85aaa5}pre code{font-size:1em;padding:0}
+  math[display=block]{overflow-x:auto;overflow-y:hidden;padding:12px 0;color:var(--blue);font-size:1.12em}
+  math{font-family:'Latin Modern Math','Cambria Math',math}
+  @media(max-width:650px){html{font-size:16px}body{padding-top:1em}nav ul{columns:1}h2{font-size:1.4em}th,td{padding:.55em}td{min-width:4.5em}blockquote{margin-inline:0}}
+  @media print{html{font-size:10pt;background:white}body{max-width:none;padding:.2cm}nav{display:none}h2,h3,header{break-after:avoid}tr,blockquote{break-inside:avoid}th{background:transparent;color:#114e55}.tableouter,pre,math[display=block]{overflow:visible}pre{white-space:pre-wrap;overflow-wrap:anywhere}td{min-width:0}table{font-size:.82em}}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Hai AI tranh cùng một chỗ</h1>
+<p class="subtitle">CRC Arena · 2.0-rc1 · Đặc tả, phản biện và thử
+nghiệm</p>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#tự-phản-biện-bản-1.0" id="toc-tự-phản-biện-bản-1.0">1. Tự
+phản biện bản 1.0</a></li>
+<li><a href="#cơ-chế-thi" id="toc-cơ-chế-thi">2. Cơ chế thi</a></li>
+<li><a href="#chấm-điểm" id="toc-chấm-điểm">3. Chấm điểm</a></li>
+<li><a href="#hai-ai-đã-chơi-trực-tiếp"
+id="toc-hai-ai-đã-chơi-trực-tiếp">4. Hai AI đã chơi trực tiếp</a></li>
+<li><a href="#tối-ưu-chính-sách-và-thử-trên-đề-mới"
+id="toc-tối-ưu-chính-sách-và-thử-trên-đề-mới">5. Tối ưu chính sách và
+thử trên đề mới</a></li>
+<li><a href="#tổ-chức-một-giải-nhiều-mô-hình"
+id="toc-tổ-chức-một-giải-nhiều-mô-hình">6. Tổ chức một giải nhiều mô
+hình</a></li>
+<li><a href="#tệp-kiểm-chứng" id="toc-tệp-kiểm-chứng">7. Tệp kiểm
+chứng</a></li>
+</ul>
+</nav>
+<blockquote>
+<p><strong>Một trận đấu đo xem ai thắng đối thủ. Một phép thử độ tin cậy
+đo xem sinh viên có lấy được đủ môn hay không.</strong> Ở đây hai câu
+hỏi đó cho hai kết luận khác nhau. Trong 300 lượt cơ bản, Repair đăng ký
+đủ 274 lần, Planner đủ 255 lần. Thế nhưng Planner thắng trực tiếp 215
+lượt, hòa 16 và thua 69.</p>
+</blockquote>
+<h2 id="tự-phản-biện-bản-1.0">1. Tự phản biện bản 1.0</h2>
+<div class="tableouter"><table>
+
+<thead>
+<tr class="header">
+<th style="text-align: left;">Vấn đề</th>
+<th style="text-align: left;">Bằng chứng hoặc hậu quả</th>
+<th style="text-align: left;">Thay đổi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Chưa đấu trực tiếp</td>
+<td style="text-align: left;">Mỗi AI thi riêng trên một bản sao. AI đăng
+ký thành công không trực tiếp lấy mất chỗ của bài thi kia.</td>
+<td style="text-align: left;">Hai ghế trong cùng hệ thống, 34 sinh viên
+nền.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lộ quy luật sinh đề</td>
+<td style="text-align: left;">Trong 357/600 bảng cũ chỉ có một lớp SKILL
+số lẻ với ngưỡng 0. Cả 357 lần đó lớp này thuộc lịch được cài trước.
+Chưa có bằng chứng thí sinh khai thác.</td>
+<td style="text-align: left;">Sinh ngẫu nhiên toàn bảng, kiểm tra tồn
+tại sau cùng. Xáo mã lớp độc lập, bỏ hoàn toàn đáp án cài trước.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Mẫu thí điểm dễ gây hiểu nhầm</td>
+<td style="text-align: left;">Chín thuật toán lấy đủ 47/54 lượt trên sáu
+đề mà mô hình gặp, so với 4.096/5.400 lượt trên cả tập.</td>
+<td style="text-align: left;">Phân tầng, công bố mẫu, dùng thống kê ghép
+theo đề. Không suy rộng từ vài trận trình diễn.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cách xếp hạng che khuất đánh đổi</td>
+<td style="text-align: left;">Tăng một lần đủ môn có thể lấn át mọi cải
+thiện lịch trên những trận khác.</td>
+<td style="text-align: left;">Tách điểm đấu trực tiếp, xác suất đủ môn,
+phần trọng số giữ được và điểm lịch.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Đồng hồ giả lập cho mọi AI 300 ms</td>
+<td style="text-align: left;">Cho biết hiệu quả chính sách khi mỗi lượt
+có cùng giá, không cho biết AI ngoài đời bấm kịp hay không.</td>
+<td style="text-align: left;">Hai chế độ độc lập, thêm số lần gọi, số
+token nếu máy chủ cung cấp, lỗi giao thức và chi phí thời gian.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Thí sinh đã quen kiểu đề</td>
+<td style="text-align: left;">Seed mới vẫn có thể lặp cấu trúc quen
+thuộc.</td>
+<td style="text-align: left;">Bộ kiểm tra thay đổi cấu trúc, báo riêng.
+Đề thi công khai sau khi mở phải được thay mới.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tự kiểm tra trên dữ liệu đã phát hành là bước thiết kế. Những phát
+hiện từ vòng này không được coi như bằng chứng xác nhận độc lập cho một
+ý tưởng nghĩ ra sau khi xem kết quả.</p>
+<h2 id="cơ-chế-thi">2. Cơ chế thi</h2>
+<p>Hai thí sinh A và B nhận quan sát ban đầu của cùng một bảng lớp và
+cùng hồ sơ sở thích. Mỗi người giữ lịch riêng. Cùng 34 đối thủ nền, họ
+dùng chung sĩ số, hàng đợi ghi giao dịch và thời điểm đóng cổng. Mục
+tiêu là lấy đủ chín học phần cho sinh viên mình đại diện. Một lớp có thể
+hết chỗ giữa lúc AI xem và lúc máy chủ xử lý.</p>
+<ul>
+<li>Mỗi thế giới có hai lượt độc lập. Lượt thứ hai đặt A vào ghế B và
+ngược lại, khởi tạo lại toàn bộ trạng thái mô hình. Mọi ngẫu nhiên của
+máy chủ gắn với ghế, lượt quyết định và seed của thế giới. Kết quả thực
+tế có thể khác theo lựa chọn của hai bên.</li>
+<li>Trong từng lượt, mỗi ghế chỉ có một yêu cầu đang chờ. Một lần quan
+sát trả về thời điểm hiện tại, hạn chót, thời điểm chụp, trạng thái
+phiên, các lớp đang giữ, ưu tiên sinh viên và bảng lớp có sĩ số. Không
+tiết lộ lượt tới, nhãn tình huống, lịch riêng đối thủ hay seed.</li>
+<li>Sáu lệnh là add, drop, login, sync, wait và finish. Đổi lớp phải nhả
+chỗ rồi đăng ký lại, có thể bị bên thứ ba chiếm. Lỗi trước khi ghi và
+mất gói sau khi ghi đều hiện timeout. Muốn kiểm tra cần đăng nhập lại.
+Sau finish, các ghế khác vẫn tiếp tục.</li>
+<li>Thời hạn 30.000 ms mô phỏng. Chỉ giao dịch ghi xong trước mốc đó
+được tính. Hủy đồng thời lớp thiếu người, sau đó chấm trên lịch còn lại.
+Kiểm tra sĩ số, trùng tiết và mỗi người tối đa một lớp trên mỗi
+môn.</li>
+<li>Nguyên tắc hòa giải tranh chấp là thứ tự đến máy chủ. Các sự kiện
+trùng thời điểm được phá hòa giả ngẫu nhiên theo khóa sự kiện. Khi chỉ
+còn một ghế, hai người cùng bấm thì nhiều nhất một người giữ được. Không
+có ưu tiên theo tên mô hình.</li>
+</ul>
+<h3 id="hai-cách-đặt-đồng-hồ">Hai cách đặt đồng hồ</h3>
+<p><strong>Fixed</strong> dùng cùng chi phí mô phỏng cho mỗi quyết định,
+mặc định 300 ms. Thời gian truyền, xử lý và chờ được cộng riêng. Đây là
+chế độ dùng cho các kết quả bên dưới.</p>
+<p><strong>Wall</strong> đo thời gian mỗi lời gọi bằng đồng hồ thực, làm
+tròn lên ms và đưa độ trễ đó vào lịch sự kiện. Mô phỏng xử lý các lời
+gọi tuần tự ở phía điều phối, thời gian chờ lời gọi của đối thủ không
+cộng vào độ trễ của mình. Thể thức này không tái hiện hai máy chủ suy
+luận cùng tranh GPU theo thời gian thực. Không so hai thể thức bằng một
+bảng xếp hạng.</p>
+<h3 id="sinh-đề">Sinh đề</h3>
+<p>Bộ sinh chọn các lớp và thời khóa biểu ngẫu nhiên, chọn các lớp có
+ngưỡng duy trì trong môn SKILL, gán mã ngẫu nhiên rồi kiểm tra bằng tìm
+kiếm liệu có ít nhất một lịch đủ chín môn chỉ dùng lớp không có ngưỡng.
+Nếu không tồn tại thì lấy lại cả bảng. Bộ kiểm tra chỉ trả đúng hoặc
+sai, không lưu lịch làm mẫu. Điều kiện tồn tại áp dụng riêng từng người,
+không bảo đảm cả 36 người cùng lấy đủ.</p>
+<p>Sáu nhóm cơ bản gồm bình thường, khan hiếm, mở cổng dồn dập, gián
+đoạn, thường xuyên nhả chỗ và đối thủ thay đổi hành vi. Hai nhóm chuyển
+cấu trúc được tách riêng:</p>
+<ul>
+<li><strong>Compressed</strong> giảm ngày bố trí các môn ngoài AI từ sáu
+xuống năm và thay số lớp của từng môn.</li>
+<li><strong>Mixed</strong> đổi số lớp, sức chứa trong cùng môn, hồ sơ sở
+thích và đưa môn AI vào một tiết bất kỳ trong tuần.</li>
+</ul>
+<p>Đây là kiểm tra độ nhạy trước thay đổi phân phối đã định trước. Vì
+cấu trúc nay được công bố, hai nhóm này không phải bộ kiểm tra bí mật
+vĩnh viễn. Chi tiết phân phối, độ trễ, hành vi nền và quy tắc hủy lớp
+nằm trong worlds.py và engine.py.</p>
+<h2 id="chấm-điểm">3. Chấm điểm</h2>
+<p>Sau khi đóng cổng, đặt A bằng 1 nếu đủ cả chín môn, bằng 0 nếu thiếu.
+V bằng tổng trọng số môn đã lấy chia tổng trọng số 17. Q bằng 1 trừ tổng
+hình phạt lịch nhân trọng số sở thích. Hai bên so lần lượt ba giá trị
+<strong>(A, V, A × Q)</strong> trên chính lượt đó.</p>
+<div class="tableouter"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Trạng thái sau cùng</th>
+<th style="text-align: left;">Cách phân thắng</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Một bên đủ, một bên thiếu</td>
+<td style="text-align: left;">Bên đủ thắng</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cả hai thiếu</td>
+<td style="text-align: left;">So trọng số môn giữ được, bằng nhau thì
+hòa</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cả hai đủ</td>
+<td style="text-align: left;">So chất lượng lịch, bằng nhau thì hòa</td>
+</tr>
+</tbody>
+</table></div>
+<p>Q phạt đi sớm, về muộn, ngày quá tải, tiết hổng và số ngày đến
+trường. Các trọng số đều công khai cho hai người chơi. Chuẩn hóa và hàm
+điểm trong scoring.py. Chỉ làm tròn tới 12 chữ số sau dấu phẩy khi so
+điểm để tránh nhiễu số thực.</p>
+<p><strong>Điểm đối đầu</strong> mỗi lượt là 1 khi thắng, ½ khi hòa và 0
+khi thua. Lấy trung bình hai ghế cùng mọi lần lặp trên cùng đề, sau đó
+tính trung bình theo đề trong nhóm và chia đều trọng số giữa các nhóm.
+Điểm 57% có thể gồm nhiều trận hòa. Không đọc thành tỷ lệ thắng 57%.</p>
+<p><strong>Độ tin cậy</strong> gồm tỷ lệ đủ môn, tỷ lệ đủ ở mọi lượt và
+mọi lần lặp trên cùng đề, mức bao phủ trọng số, điểm lịch trung bình
+tính 0 khi thiếu. Báo cả số lỗi, token đo được và chi phí quyết định.
+Với đối thủ khác nhau, tỷ lệ đủ cũng có thể đổi. Muốn chấm độc lập một
+trợ lý dùng cho sinh viên, nên bắt từng trợ lý đấu cùng danh sách đối
+thủ chuẩn, cùng số đề và cùng trọng số.</p>
+<p><strong>Độ bất định</strong> được tính bằng lấy mẫu lại 4.000 lần
+trong từng nhóm, seed thống kê 731. Mỗi đơn vị lấy mẫu là toàn bộ một
+đề, giữ hai ghế và mọi lần lặp đi cùng nhau. Không báo khoảng cho nhóm
+có dưới mười đề. Các khoảng là mô tả theo từng cặp, chưa hiệu chỉnh đa
+so sánh, không bảo đảm thứ hạng tổng quát. Cả hai bảng đều giữ những
+lượt lỗi. Khi có lỗi kết nối mô hình, báo cáo đánh dấu không đủ điều
+kiện xếp hạng.</p>
+<h2 id="hai-ai-đã-chơi-trực-tiếp">4. Hai AI đã chơi trực tiếp</h2>
+<p>Thử một đề nhóm mở cổng dồn dập, hai lượt đổi ghế, bốn phiên mới độc
+lập của <strong>cùng một mô hình</strong>. Hai bên có cùng luật, khác
+chỉ dẫn chiến lược ban đầu. A được gợi ý neo BIO, MAT và ORG. B được gợi
+ý giữ nhiều phương án và ưu tiên nơi khan chỗ. Được phép đổi chiến lược.
+Mỗi phiên tự chọn hành động ở từng bước, không chạy bộ giải để quyết
+định hộ.</p>
+<div class="tableouter"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Lượt</th>
+<th style="text-align: left;">A</th>
+<th style="text-align: left;">B</th>
+<th style="text-align: left;">Kết quả</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A ghế 0, B ghế 1</td>
+<td style="text-align: left;">9/9 · 56,75%</td>
+<td style="text-align: left;">9/9 · 56,75%</td>
+<td style="text-align: left;">Hòa</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A ghế 1, B ghế 0</td>
+<td style="text-align: left;">9/9 · 56,75%</td>
+<td style="text-align: left;">9/9 · 56,75%</td>
+<td style="text-align: left;">Hòa</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bốn phiên chọn tổng cộng 40 hành động, gồm bốn lần kết thúc. Không có
+lỗi máy chủ hay tranh hụt chỗ nào ở hai ghế dự thi trong trường hợp này.
+Lịch của ghế 0 học sáu ngày, không dậy sớm và không có ngày vượt sáu
+tiết. Ghế 1 gom vào bốn ngày nhưng chịu phạt quá tải tối đa. Cả hai lịch
+có điểm bằng nhau sau khi cộng đủ các hình phạt.</p>
+<p>Đây là phép thử giao thức. Một đề không phân định được hiệu quả của
+hai chỉ dẫn. Gợi ý neo cũng không cưỡng chế nước đi, nên không được coi
+là kiểm định đúng thuật toán anchor. Không có nhà cung cấp mô hình bên
+ngoài nào được gọi trong thử nghiệm này.</p>
+<h2 id="tối-ưu-chính-sách-và-thử-trên-đề-mới">5. Tối ưu chính sách và
+thử trên đề mới</h2>
+<p>Repair ưu tiên bảo vệ nhiều đường tới một lịch đủ môn. Điểm yếu đã
+thấy ở bản 1.0 là nhiều lịch có chất lượng thấp cũng đóng góp vào quyết
+định. <strong>Hybrid</strong> giữ cách sửa lịch của Repair, lọc lịch có
+nguy cơ hủy khi còn lựa chọn an toàn rồi chỉ xét các lịch có Q cách lịch
+tốt nhất trong tập còn lại tối đa 3,5 điểm phần trăm. Tăng trọng số của
+chất lượng khi tổng hợp các lịch còn lại. Đây là tham số thiết kế, chưa
+chứng minh tối ưu. Planner là đối chứng tìm kiếm chùm giữ tối đa 16
+phương án bộ phận.</p>
+<p>Ba cặp đấu trên cùng 200 đề mới, mỗi nhóm 25 đề. Mỗi cặp có 300 lượt
+cơ bản và 100 lượt chuyển cấu trúc. Tổng cộng 1.200 lượt đấu trực tiếp
+giữa các thuật toán.</p>
+<h3 id="sáu-nhóm-cơ-bản">Sáu nhóm cơ bản</h3>
+<div class="tableouter"><table>
+
+<thead>
+<tr class="header">
+<th style="text-align: left;">Bên A gặp B</th>
+<th style="text-align: left;">A thắng / hòa / thua</th>
+<th style="text-align: right;">Điểm A</th>
+<th style="text-align: left;">Khoảng 95%</th>
+<th style="text-align: left;">Đủ môn A / B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Hybrid gặp Planner</td>
+<td style="text-align: left;">119 / 104 / 77</td>
+<td style="text-align: right;">57,00%</td>
+<td style="text-align: left;">52,67–61,17%</td>
+<td style="text-align: left;">91,67% / 82,67%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Repair gặp Planner</td>
+<td style="text-align: left;">69 / 16 / 215</td>
+<td style="text-align: right;">25,67%</td>
+<td style="text-align: left;">20,83–30,33%</td>
+<td style="text-align: left;">91,33% / 85,00%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hybrid gặp Repair</td>
+<td style="text-align: left;">236 / 21 / 43</td>
+<td style="text-align: right;">82,17%</td>
+<td style="text-align: left;">78,00–86,33%</td>
+<td style="text-align: left;">89,00% / 93,00%</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="hai-nhóm-thay-đổi-cấu-trúc">Hai nhóm thay đổi cấu trúc</h3>
+<div class="tableouter"><table>
+
+<thead>
+<tr class="header">
+<th style="text-align: left;">Bên A gặp B</th>
+<th style="text-align: left;">A thắng / hòa / thua</th>
+<th style="text-align: right;">Điểm A</th>
+<th style="text-align: left;">Khoảng 95%</th>
+<th style="text-align: left;">Đủ môn A / B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Hybrid gặp Planner</td>
+<td style="text-align: left;">46 / 18 / 36</td>
+<td style="text-align: right;">55,00%</td>
+<td style="text-align: left;">48,00–62,50%</td>
+<td style="text-align: left;">82,00% / 85,00%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Repair gặp Planner</td>
+<td style="text-align: left;">27 / 6 / 67</td>
+<td style="text-align: right;">30,00%</td>
+<td style="text-align: left;">22,00–38,50%</td>
+<td style="text-align: left;">88,00% / 83,00%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hybrid gặp Repair</td>
+<td style="text-align: left;">71 / 6 / 23</td>
+<td style="text-align: right;">74,00%</td>
+<td style="text-align: left;">66,50–81,50%</td>
+<td style="text-align: left;">84,00% / 88,00%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Kết luận vừa đủ.</strong> Hybrid có lợi thế đối đầu trước
+Planner ở nhóm cơ bản. Khi đổi cấu trúc, khoảng 95% bao gồm 50% và
+Hybrid đăng ký đủ ít hơn Planner ba lượt trên 100. Nếu ưu tiên tránh
+thiếu môn, Repair vẫn đáng giữ làm đối chứng. Không gọi bất kỳ thuật
+toán nào là vô địch cho mọi mục tiêu. Trong cả ba cặp, các thuật toán
+biết trước cấu trúc chung của mô phỏng, chúng không đại diện cho LLM
+chưa được hướng dẫn.</p>
+<h2 id="tổ-chức-một-giải-nhiều-mô-hình">6. Tổ chức một giải nhiều mô
+hình</h2>
+<ol type="1">
+<li><strong>Chốt danh tính bài thi.</strong> Tách bảng mô hình dùng
+chung prompt và giao thức, bảng hệ thống có công cụ và bộ giải riêng,
+bảng thời gian đo thực. Bản chạy kèm hỗ trợ mô hình qua giao thức chung
+và đối chứng lập trình. Kết quả chỉ thuộc về cấu hình được khai
+báo.</li>
+<li><strong>Đăng ký trước.</strong> Chốt phiên bản mô hình, thời điểm,
+ngôn ngữ, prompt, giới hạn ngữ cảnh, độ ngẫu nhiên, công cụ, ngân sách
+suy luận và giới hạn tài nguyên. Không đổi sau khi đã nhìn thấy điểm.
+Đối với dịch vụ không cho cố định phiên bản, ghi rõ giới hạn tái
+lập.</li>
+<li><strong>Giữ kín đề.</strong> Sinh seed mới ở máy chấm sau khi khóa
+cấu hình. Chia tập luyện, đề kín cùng phân phối và bộ chuyển cấu trúc
+riêng. Công bố mã cam kết trước khi gọi thí sinh, chỉ đưa quan sát công
+khai. Thay toàn bộ đề đã công bố. Máy chủ mô hình chỉ nhận yêu cầu HTTP
+và không có quyền đọc tệp của trọng tài.</li>
+<li><strong>Thi đổi ghế.</strong> Mỗi cặp dùng chung bộ đề, thay phiên
+ghế 0 và 1, thay phiên người ngồi ghế 0 trước. Lặp lại trên cùng đề để
+đo tính nhất quán. Quyết định cỡ mẫu theo độ chính xác mong muốn sau đợt
+thăm dò. Giữ một đề làm đơn vị thống kê. Với nhiều mô hình, dùng lịch
+vòng tròn gặp mọi đối thủ, báo ma trận từng cặp để thấy quan hệ thắng
+thua không bắc cầu.</li>
+<li><strong>Đo chi phí.</strong> Số lần gọi, thời gian suy luận, token
+đầu vào và đầu ra có số đo, tỷ lệ câu trả lời sai và lỗi kết nối. Đặt
+giới hạn giá ở máy chủ. Không chọn lần trả lời đẹp nhất trong nhiều lần
+thử. Duy trì bảng riêng cho những bài khác ngân sách.</li>
+<li><strong>Xác nhận độc lập.</strong> Nhóm khác chạy lại trên cấu trúc
+đề chưa công bố, kiểm tra cả chính sách đơn giản, đối chứng chỉ nhìn
+lượt hiện tại và tác nhân có trí nhớ. Chưa nên dùng bản thử để suy ra
+hiệu suất trên cổng đăng ký thật.</li>
+</ol>
+<p>Bản này chưa cung cấp máy chủ thi công khai, kiểm toán bên thứ ba,
+bảng xếp hạng nhiều nhà cung cấp hoặc cơ chế ép tham số bên trong mô
+hình từ xa. Người tổ chức vẫn phải quản lý quyền truy cập, phiên bản và
+chi phí. Không dùng mã thí sinh không tin cậy trong tiến trình máy
+chấm.</p>
+<h2 id="tệp-kiểm-chứng">7. Tệp kiểm chứng</h2>
+<p>Mở QUICKSTART.md trong gói để dùng hai mô hình thật. Trình chạy gửi
+yêu cầu đến endpoint do người tổ chức chỉ định. Mỗi lượt có một lịch sử
+mới. Giao thức chỉ chấp nhận một hành động JSON, không tự sửa hoặc gọi
+lại khi đầu ra sai. Ba kiểm thử HTTP dùng dịch vụ giả lập trên máy cục
+bộ; một kiểm thử tích hợp riêng kiểm tra hai kết nối độc lập.</p>
+<pre class="bash"><code>python3 -m unittest -v
+python3 check.py
+python3 contest.py hybrid planner --groups rush --cases 2 --out demo --audit</code></pre>
+<p>Mỗi giải có commitment.txt, reveal.json và duels.csv. Các tệp trong
+prompt_duel có thêm nhật ký quan sát và hành động. Chương trình kiểm tra
+chạy lại cả 1.200 lượt đối chứng, rồi phát lại hai lượt AI từ hành động
+đã lưu để kiểm tra từng quan sát và điểm. Phát lại không có nghĩa mô
+hình sẽ sinh nguyên các hành động đó nếu hỏi lần nữa.</p>
+<p>Mã cam kết ba cặp đối chứng, trước khi chạy</p>
+<p><code>8e1b29c20221e6bb2ad13311d74e0a1f56049b25b7d17457bcc724320f185fd8</code></p>
+<p>Mã cam kết lượt AI trực tiếp</p>
+<p><code>30768a1ac06039db09cfbd274f0cde7e14e63a94d120f1aca59c0da431e0b7b2</code></p>
+<p><strong>Nhật ký chỉnh sửa.</strong> Khi in bảng đầu tiên, ký tự phần
+trăm gây lỗi trình bày. Hai cặp còn lại được chạy tiếp sau khi khớp cam
+kết gốc, không sinh lại đề. Đã sửa định dạng và xử lý trường thống kê
+tùy chọn của cổng thủ công. Bản in ban đầu được lưu trong
+report.initial.txt để kiểm tra mã băm. Bộ sinh, tính điểm, chiến lược và
+phân công ghế không sửa sau khi chốt. Mã cam kết giúp kiểm tra tính toàn
+vẹn của hồ sơ. Nó không thay thế xác nhận thời điểm của bên thứ ba hay
+chứng minh cách ly tuyệt đối.</p>
+<h3 id="tài-liệu-phương-pháp">Tài liệu phương pháp</h3>
+<ul>
+<li>Kapoor và cộng sự, <a href="https://arxiv.org/abs/2407.01502">AI
+Agents That Matter</a>, 2024. Tham khảo cách tách hiệu quả và chi phí,
+kiểm soát học mẹo và thiết kế tập giữ lại.</li>
+<li>Yao và cộng sự, <a
+href="https://arxiv.org/abs/2406.12045">τ-bench</a>, 2024. Tham khảo
+kiểm tra trạng thái cuối và độ ổn định qua nhiều lần chạy. Chỉ số đủ ở
+mọi ghế của CRC là lựa chọn riêng, hai lượt đổi ghế không phải các mẫu
+độc lập.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,11 @@
+A = hybrid    B = repair    step = 300 ms
+Core: worlds=150 legs=300  A W/D/L=[236, 21, 43] points=82.17%
+  Paired stratified bootstrap 95%=[78.00%, 86.33%]
+  calm=91.0% churn=95.0% outage=82.0% rush=83.0% scarce=69.0% shift=73.0%
+  A: all=89.00% coverage=98.76% earned=49.77% all legs per world=82.00% invalid/leg=0.00 faults=0 charged_ms/leg=4418
+  B: all=93.00% coverage=99.22% earned=42.06% all legs per world=87.33% invalid/leg=0.00 faults=0 charged_ms/leg=4068
+Transfer: worlds=50 legs=100  A W/D/L=[71, 6, 23] points=74.00%
+  Paired stratified bootstrap 95%=[66.50%, 81.50%]
+  compressed=77.0% mixed=71.0%
+  A: all=84.00% coverage=97.88% earned=43.31% all legs per world=70.00% invalid/leg=0.00 faults=0 charged_ms/leg=4737
+  B: all=88.00% coverage=98.29% earned=36.48% all legs per world=78.00% invalid/leg=0.00 faults=0 charged_ms/leg=4419

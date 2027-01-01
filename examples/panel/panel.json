@@ -1,0 +1,882 @@
+[
+  {
+    "worlds": 90,
+    "legs": 180,
+    "A": {
+      "actions": 5344,
+      "requests": 3512,
+      "timeouts": 255,
+      "full": 58,
+      "invalid": 0,
+      "lost_cancel": 7,
+      "think_ms": 1603200,
+      "complete": 0.3888888888888889,
+      "coverage": 0.8790849673202614,
+      "earned": 0.13072685185185187,
+      "quality_if_complete": 0.3361547619047619,
+      "reliability": 0.2777777777777778,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.07260820045558086,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 8906.666666666666
+    },
+    "B": {
+      "actions": 2832,
+      "requests": 2281,
+      "timeouts": 184,
+      "full": 54,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 849600,
+      "complete": 0.8555555555555555,
+      "coverage": 0.9852941176470589,
+      "earned": 0.48316203703703703,
+      "quality_if_complete": 0.5647348484848485,
+      "reliability": 0.7666666666666667,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08066637439719421,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4720.0
+    },
+    "groups": {
+      "calm": {
+        "worlds": 15,
+        "point_rate_A": 0.0,
+        "completion_delta": -0.4666666666666667
+      },
+      "scarce": {
+        "worlds": 15,
+        "point_rate_A": 0.1,
+        "completion_delta": -0.4666666666666667
+      },
+      "rush": {
+        "worlds": 15,
+        "point_rate_A": 0.1,
+        "completion_delta": -0.43333333333333335
+      },
+      "outage": {
+        "worlds": 15,
+        "point_rate_A": 0.06666666666666667,
+        "completion_delta": -0.43333333333333335
+      },
+      "churn": {
+        "worlds": 15,
+        "point_rate_A": 0.16666666666666666,
+        "completion_delta": -0.43333333333333335
+      },
+      "shift": {
+        "worlds": 15,
+        "point_rate_A": 0.2,
+        "completion_delta": -0.5666666666666667
+      }
+    },
+    "wins": 19,
+    "draws": 0,
+    "losses": 161,
+    "point_rate_A": 0.10555555555555556,
+    "completion_delta": -0.4666666666666667,
+    "point_rate_A_ci95": [
+      0.061111111111111116,
+      0.15555555555555556
+    ],
+    "completion_delta_ci95": [
+      -0.5722222222222223,
+      -0.3666666666666667
+    ],
+    "policy": "random"
+  },
+  {
+    "worlds": 90,
+    "legs": 180,
+    "A": {
+      "actions": 5538,
+      "requests": 3591,
+      "timeouts": 250,
+      "full": 45,
+      "invalid": 0,
+      "lost_cancel": 7,
+      "think_ms": 1661400,
+      "complete": 0.37777777777777777,
+      "coverage": 0.8761437908496732,
+      "earned": 0.1208287037037037,
+      "quality_if_complete": 0.3198406862745098,
+      "reliability": 0.32222222222222224,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.06961849067112225,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 9230.0
+    },
+    "B": {
+      "actions": 2695,
+      "requests": 2219,
+      "timeouts": 184,
+      "full": 55,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 808500,
+      "complete": 0.8833333333333333,
+      "coverage": 0.9872549019607844,
+      "earned": 0.4952916666666667,
+      "quality_if_complete": 0.5607075471698113,
+      "reliability": 0.8,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.0829202343397927,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4491.666666666667
+    },
+    "groups": {
+      "calm": {
+        "worlds": 15,
+        "point_rate_A": 0.0,
+        "completion_delta": -0.4666666666666667
+      },
+      "scarce": {
+        "worlds": 15,
+        "point_rate_A": 0.08333333333333333,
+        "completion_delta": -0.6333333333333333
+      },
+      "rush": {
+        "worlds": 15,
+        "point_rate_A": 0.03333333333333333,
+        "completion_delta": -0.5333333333333333
+      },
+      "outage": {
+        "worlds": 15,
+        "point_rate_A": 0.03333333333333333,
+        "completion_delta": -0.36666666666666664
+      },
+      "churn": {
+        "worlds": 15,
+        "point_rate_A": 0.05,
+        "completion_delta": -0.5333333333333333
+      },
+      "shift": {
+        "worlds": 15,
+        "point_rate_A": 0.11666666666666667,
+        "completion_delta": -0.5
+      }
+    },
+    "wins": 8,
+    "draws": 3,
+    "losses": 169,
+    "point_rate_A": 0.05277777777777778,
+    "completion_delta": -0.5055555555555555,
+    "point_rate_A_ci95": [
+      0.024999999999999998,
+      0.0861111111111111
+    ],
+    "completion_delta_ci95": [
+      -0.6000000000000001,
+      -0.41111111111111115
+    ],
+    "policy": "first"
+  },
+  {
+    "worlds": 90,
+    "legs": 180,
+    "A": {
+      "actions": 3739,
+      "requests": 2733,
+      "timeouts": 212,
+      "full": 73,
+      "invalid": 0,
+      "lost_cancel": 2,
+      "think_ms": 1121700,
+      "complete": 0.6722222222222223,
+      "coverage": 0.9660130718954248,
+      "earned": 0.3570277777777778,
+      "quality_if_complete": 0.5311157024793388,
+      "reliability": 0.5333333333333333,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.07757043541895353,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 6231.666666666667
+    },
+    "B": {
+      "actions": 2795,
+      "requests": 2275,
+      "timeouts": 185,
+      "full": 74,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 838500,
+      "complete": 0.8666666666666667,
+      "coverage": 0.9852941176470589,
+      "earned": 0.4882314814814815,
+      "quality_if_complete": 0.5633440170940172,
+      "reliability": 0.7666666666666667,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08131868131868132,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4658.333333333333
+    },
+    "groups": {
+      "calm": {
+        "worlds": 15,
+        "point_rate_A": 0.23333333333333334,
+        "completion_delta": -0.06666666666666667
+      },
+      "scarce": {
+        "worlds": 15,
+        "point_rate_A": 0.25,
+        "completion_delta": -0.06666666666666667
+      },
+      "rush": {
+        "worlds": 15,
+        "point_rate_A": 0.26666666666666666,
+        "completion_delta": -0.3
+      },
+      "outage": {
+        "worlds": 15,
+        "point_rate_A": 0.38333333333333336,
+        "completion_delta": -0.13333333333333333
+      },
+      "churn": {
+        "worlds": 15,
+        "point_rate_A": 0.21666666666666667,
+        "completion_delta": -0.23333333333333334
+      },
+      "shift": {
+        "worlds": 15,
+        "point_rate_A": 0.3,
+        "completion_delta": -0.36666666666666664
+      }
+    },
+    "wins": 39,
+    "draws": 21,
+    "losses": 120,
+    "point_rate_A": 0.275,
+    "completion_delta": -0.19444444444444445,
+    "point_rate_A_ci95": [
+      0.21388888888888888,
+      0.3416666666666666
+    ],
+    "completion_delta_ci95": [
+      -0.26666666666666666,
+      -0.12777777777777777
+    ],
+    "policy": "anchor"
+  },
+  {
+    "worlds": 90,
+    "legs": 180,
+    "A": {
+      "actions": 3012,
+      "requests": 2378,
+      "timeouts": 184,
+      "full": 82,
+      "invalid": 0,
+      "lost_cancel": 1,
+      "think_ms": 903600,
+      "complete": 0.8166666666666667,
+      "coverage": 0.9787581699346405,
+      "earned": 0.4183981481481482,
+      "quality_if_complete": 0.5123242630385487,
+      "reliability": 0.7222222222222222,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.07737594617325484,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 5020.0
+    },
+    "B": {
+      "actions": 2845,
+      "requests": 2296,
+      "timeouts": 186,
+      "full": 67,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 853500,
+      "complete": 0.85,
+      "coverage": 0.9852941176470589,
+      "earned": 0.47955555555555557,
+      "quality_if_complete": 0.5641830065359478,
+      "reliability": 0.7333333333333333,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08101045296167247,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4741.666666666667
+    },
+    "groups": {
+      "calm": {
+        "worlds": 15,
+        "point_rate_A": 0.1,
+        "completion_delta": 0.0
+      },
+      "scarce": {
+        "worlds": 15,
+        "point_rate_A": 0.16666666666666666,
+        "completion_delta": -0.06666666666666667
+      },
+      "rush": {
+        "worlds": 15,
+        "point_rate_A": 0.35,
+        "completion_delta": -0.1
+      },
+      "outage": {
+        "worlds": 15,
+        "point_rate_A": 0.2,
+        "completion_delta": 0.0
+      },
+      "churn": {
+        "worlds": 15,
+        "point_rate_A": 0.2833333333333333,
+        "completion_delta": 0.0
+      },
+      "shift": {
+        "worlds": 15,
+        "point_rate_A": 0.3333333333333333,
+        "completion_delta": -0.03333333333333333
+      }
+    },
+    "wins": 31,
+    "draws": 24,
+    "losses": 125,
+    "point_rate_A": 0.23888888888888887,
+    "completion_delta": -0.03333333333333333,
+    "point_rate_A_ci95": [
+      0.18611111111111112,
+      0.2916666666666667
+    ],
+    "completion_delta_ci95": [
+      -0.08333333333333333,
+      0.011111111111111112
+    ],
+    "policy": "adaptive"
+  },
+  {
+    "worlds": 90,
+    "legs": 180,
+    "A": {
+      "actions": 2737,
+      "requests": 2237,
+      "timeouts": 182,
+      "full": 62,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 821100,
+      "complete": 0.8666666666666667,
+      "coverage": 0.9862745098039216,
+      "earned": 0.48231944444444447,
+      "quality_if_complete": 0.5565224358974359,
+      "reliability": 0.7555555555555555,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.0813589628967367,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4561.666666666667
+    },
+    "B": {
+      "actions": 2737,
+      "requests": 2237,
+      "timeouts": 182,
+      "full": 62,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 821100,
+      "complete": 0.8666666666666667,
+      "coverage": 0.9862745098039216,
+      "earned": 0.48231944444444447,
+      "quality_if_complete": 0.5565224358974359,
+      "reliability": 0.7555555555555555,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.0813589628967367,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4561.666666666667
+    },
+    "groups": {
+      "calm": {
+        "worlds": 15,
+        "point_rate_A": 0.5,
+        "completion_delta": 0.0
+      },
+      "scarce": {
+        "worlds": 15,
+        "point_rate_A": 0.5,
+        "completion_delta": 0.0
+      },
+      "rush": {
+        "worlds": 15,
+        "point_rate_A": 0.5,
+        "completion_delta": 0.0
+      },
+      "outage": {
+        "worlds": 15,
+        "point_rate_A": 0.5,
+        "completion_delta": 0.0
+      },
+      "churn": {
+        "worlds": 15,
+        "point_rate_A": 0.5,
+        "completion_delta": 0.0
+      },
+      "shift": {
+        "worlds": 15,
+        "point_rate_A": 0.5,
+        "completion_delta": 0.0
+      }
+    },
+    "wins": 46,
+    "draws": 88,
+    "losses": 46,
+    "point_rate_A": 0.5,
+    "completion_delta": 0.0,
+    "point_rate_A_ci95": [
+      0.5,
+      0.5
+    ],
+    "completion_delta_ci95": [
+      0.0,
+      0.0
+    ],
+    "policy": "planner"
+  },
+  {
+    "worlds": 90,
+    "legs": 180,
+    "A": {
+      "actions": 3918,
+      "requests": 2828,
+      "timeouts": 207,
+      "full": 95,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 1175400,
+      "complete": 0.6777777777777778,
+      "coverage": 0.9715686274509804,
+      "earned": 0.39322685185185186,
+      "quality_if_complete": 0.5801707650273225,
+      "reliability": 0.5444444444444444,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.0731966053748232,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 6530.0
+    },
+    "B": {
+      "actions": 2755,
+      "requests": 2254,
+      "timeouts": 186,
+      "full": 62,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 826500,
+      "complete": 0.8722222222222222,
+      "coverage": 0.988562091503268,
+      "earned": 0.48535185185185187,
+      "quality_if_complete": 0.5564543524416136,
+      "reliability": 0.7888888888888889,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08251996450754215,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4591.666666666667
+    },
+    "groups": {
+      "calm": {
+        "worlds": 15,
+        "point_rate_A": 0.6333333333333333,
+        "completion_delta": 0.0
+      },
+      "scarce": {
+        "worlds": 15,
+        "point_rate_A": 0.16666666666666666,
+        "completion_delta": -0.4
+      },
+      "rush": {
+        "worlds": 15,
+        "point_rate_A": 0.31666666666666665,
+        "completion_delta": -0.26666666666666666
+      },
+      "outage": {
+        "worlds": 15,
+        "point_rate_A": 0.55,
+        "completion_delta": -0.13333333333333333
+      },
+      "churn": {
+        "worlds": 15,
+        "point_rate_A": 0.6,
+        "completion_delta": -0.13333333333333333
+      },
+      "shift": {
+        "worlds": 15,
+        "point_rate_A": 0.4166666666666667,
+        "completion_delta": -0.23333333333333334
+      }
+    },
+    "wins": 60,
+    "draws": 41,
+    "losses": 79,
+    "point_rate_A": 0.44722222222222224,
+    "completion_delta": -0.19444444444444445,
+    "point_rate_A_ci95": [
+      0.38611111111111107,
+      0.5083333333333333
+    ],
+    "completion_delta_ci95": [
+      -0.26666666666666666,
+      -0.12777777777777777
+    ],
+    "policy": "static"
+  },
+  {
+    "worlds": 90,
+    "legs": 180,
+    "A": {
+      "actions": 2276,
+      "requests": 2002,
+      "timeouts": 171,
+      "full": 41,
+      "invalid": 0,
+      "lost_cancel": 6,
+      "think_ms": 682800,
+      "complete": 0.9222222222222223,
+      "coverage": 0.9921568627450981,
+      "earned": 0.40402314814814816,
+      "quality_if_complete": 0.43809738955823296,
+      "reliability": 0.8777777777777778,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08541458541458541,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 3793.3333333333335
+    },
+    "B": {
+      "actions": 2834,
+      "requests": 2294,
+      "timeouts": 189,
+      "full": 68,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 850200,
+      "complete": 0.8555555555555555,
+      "coverage": 0.9866013071895425,
+      "earned": 0.47936574074074073,
+      "quality_if_complete": 0.5602976190476191,
+      "reliability": 0.7555555555555555,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08238884045335658,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4723.333333333333
+    },
+    "groups": {
+      "calm": {
+        "worlds": 15,
+        "point_rate_A": 0.0,
+        "completion_delta": -0.06666666666666667
+      },
+      "scarce": {
+        "worlds": 15,
+        "point_rate_A": 0.26666666666666666,
+        "completion_delta": 0.16666666666666666
+      },
+      "rush": {
+        "worlds": 15,
+        "point_rate_A": 0.3333333333333333,
+        "completion_delta": 0.2
+      },
+      "outage": {
+        "worlds": 15,
+        "point_rate_A": 0.16666666666666666,
+        "completion_delta": -0.03333333333333333
+      },
+      "churn": {
+        "worlds": 15,
+        "point_rate_A": 0.23333333333333334,
+        "completion_delta": 0.1
+      },
+      "shift": {
+        "worlds": 15,
+        "point_rate_A": 0.3333333333333333,
+        "completion_delta": 0.03333333333333333
+      }
+    },
+    "wins": 38,
+    "draws": 4,
+    "losses": 138,
+    "point_rate_A": 0.2222222222222222,
+    "completion_delta": 0.06666666666666667,
+    "point_rate_A_ci95": [
+      0.16666666666666666,
+      0.2833333333333334
+    ],
+    "completion_delta_ci95": [
+      0.0,
+      0.13333333333333333
+    ],
+    "policy": "support"
+  },
+  {
+    "worlds": 90,
+    "legs": 180,
+    "A": {
+      "actions": 2369,
+      "requests": 2033,
+      "timeouts": 169,
+      "full": 14,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 710700,
+      "complete": 0.9388888888888889,
+      "coverage": 0.9950980392156863,
+      "earned": 0.4467453703703704,
+      "quality_if_complete": 0.4758234714003945,
+      "reliability": 0.8777777777777778,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08312838170191834,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 3948.3333333333335
+    },
+    "B": {
+      "actions": 2865,
+      "requests": 2304,
+      "timeouts": 186,
+      "full": 57,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 859500,
+      "complete": 0.85,
+      "coverage": 0.9869281045751634,
+      "earned": 0.47773611111111114,
+      "quality_if_complete": 0.5620424836601308,
+      "reliability": 0.7444444444444445,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08072916666666667,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4775.0
+    },
+    "groups": {
+      "calm": {
+        "worlds": 15,
+        "point_rate_A": 0.03333333333333333,
+        "completion_delta": 0.0
+      },
+      "scarce": {
+        "worlds": 15,
+        "point_rate_A": 0.36666666666666664,
+        "completion_delta": 0.16666666666666666
+      },
+      "rush": {
+        "worlds": 15,
+        "point_rate_A": 0.2833333333333333,
+        "completion_delta": 0.1
+      },
+      "outage": {
+        "worlds": 15,
+        "point_rate_A": 0.26666666666666666,
+        "completion_delta": 0.06666666666666667
+      },
+      "churn": {
+        "worlds": 15,
+        "point_rate_A": 0.21666666666666667,
+        "completion_delta": 0.1
+      },
+      "shift": {
+        "worlds": 15,
+        "point_rate_A": 0.2833333333333333,
+        "completion_delta": 0.1
+      }
+    },
+    "wins": 38,
+    "draws": 11,
+    "losses": 131,
+    "point_rate_A": 0.24166666666666667,
+    "completion_delta": 0.08888888888888889,
+    "point_rate_A_ci95": [
+      0.18055555555555555,
+      0.3055555555555555
+    ],
+    "completion_delta_ci95": [
+      0.044444444444444446,
+      0.13888888888888887
+    ],
+    "policy": "reserve"
+  },
+  {
+    "worlds": 90,
+    "legs": 180,
+    "A": {
+      "actions": 2369,
+      "requests": 2035,
+      "timeouts": 170,
+      "full": 15,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 710700,
+      "complete": 0.9388888888888889,
+      "coverage": 0.9954248366013072,
+      "earned": 0.4467453703703704,
+      "quality_if_complete": 0.4758234714003945,
+      "reliability": 0.8777777777777778,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08353808353808354,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 3948.3333333333335
+    },
+    "B": {
+      "actions": 2865,
+      "requests": 2304,
+      "timeouts": 186,
+      "full": 57,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 859500,
+      "complete": 0.85,
+      "coverage": 0.9869281045751634,
+      "earned": 0.47773611111111114,
+      "quality_if_complete": 0.5620424836601308,
+      "reliability": 0.7444444444444445,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08072916666666667,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4775.0
+    },
+    "groups": {
+      "calm": {
+        "worlds": 15,
+        "point_rate_A": 0.03333333333333333,
+        "completion_delta": 0.0
+      },
+      "scarce": {
+        "worlds": 15,
+        "point_rate_A": 0.36666666666666664,
+        "completion_delta": 0.16666666666666666
+      },
+      "rush": {
+        "worlds": 15,
+        "point_rate_A": 0.2833333333333333,
+        "completion_delta": 0.1
+      },
+      "outage": {
+        "worlds": 15,
+        "point_rate_A": 0.26666666666666666,
+        "completion_delta": 0.06666666666666667
+      },
+      "churn": {
+        "worlds": 15,
+        "point_rate_A": 0.21666666666666667,
+        "completion_delta": 0.1
+      },
+      "shift": {
+        "worlds": 15,
+        "point_rate_A": 0.2833333333333333,
+        "completion_delta": 0.1
+      }
+    },
+    "wins": 38,
+    "draws": 11,
+    "losses": 131,
+    "point_rate_A": 0.24166666666666667,
+    "completion_delta": 0.08888888888888889,
+    "point_rate_A_ci95": [
+      0.18055555555555555,
+      0.3055555555555555
+    ],
+    "completion_delta_ci95": [
+      0.044444444444444446,
+      0.13888888888888887
+    ],
+    "policy": "repair"
+  },
+  {
+    "worlds": 90,
+    "legs": 180,
+    "A": {
+      "actions": 2572,
+      "requests": 2160,
+      "timeouts": 179,
+      "full": 55,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 771600,
+      "complete": 0.9055555555555556,
+      "coverage": 0.9895424836601308,
+      "earned": 0.522175925925926,
+      "quality_if_complete": 0.5766359918200409,
+      "reliability": 0.8222222222222222,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.08287037037037037,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4286.666666666667
+    },
+    "B": {
+      "actions": 2841,
+      "requests": 2290,
+      "timeouts": 180,
+      "full": 63,
+      "invalid": 0,
+      "lost_cancel": 0,
+      "think_ms": 852300,
+      "complete": 0.8555555555555555,
+      "coverage": 0.9846405228758169,
+      "earned": 0.4727222222222222,
+      "quality_if_complete": 0.5525324675324675,
+      "reliability": 0.7777777777777778,
+      "invalid_rate": 0.0,
+      "timeout_rate": 0.07860262008733625,
+      "faults": 0,
+      "fault_rate": 0.0,
+      "think_ms_per_leg": 4735.0
+    },
+    "groups": {
+      "calm": {
+        "worlds": 15,
+        "point_rate_A": 0.4666666666666667,
+        "completion_delta": 0.0
+      },
+      "scarce": {
+        "worlds": 15,
+        "point_rate_A": 0.55,
+        "completion_delta": -0.03333333333333333
+      },
+      "rush": {
+        "worlds": 15,
+        "point_rate_A": 0.7166666666666667,
+        "completion_delta": 0.16666666666666666
+      },
+      "outage": {
+        "worlds": 15,
+        "point_rate_A": 0.65,
+        "completion_delta": 0.03333333333333333
+      },
+      "churn": {
+        "worlds": 15,
+        "point_rate_A": 0.6,
+        "completion_delta": 0.06666666666666667
+      },
+      "shift": {
+        "worlds": 15,
+        "point_rate_A": 0.55,
+        "completion_delta": 0.06666666666666667
+      }
+    },
+    "wins": 77,
+    "draws": 58,
+    "losses": 45,
+    "point_rate_A": 0.5888888888888889,
+    "completion_delta": 0.049999999999999996,
+    "point_rate_A_ci95": [
+      0.5333333333333333,
+      0.6472222222222223
+    ],
+    "completion_delta_ci95": [
+      -0.011111111111111113,
+      0.11666666666666665
+    ],
+    "policy": "hybrid"
+  }
+]

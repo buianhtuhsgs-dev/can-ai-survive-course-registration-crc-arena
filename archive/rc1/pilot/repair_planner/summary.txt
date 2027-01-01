@@ -1,0 +1,11 @@
+A = repair    B = planner    step = 300 ms
+Core: worlds=150 legs=300  A W/D/L=[69, 16, 215] points=25.67%
+  Paired stratified bootstrap 95%=[20.83%, 30.33%]
+  calm=12.0% churn=21.0% outage=20.0% rush=28.0% scarce=28.0% shift=45.0%
+  A: all=91.33% coverage=98.90% earned=42.16% all legs per world=83.33% invalid/leg=0.00 faults=0 charged_ms/leg=4185
+  B: all=85.00% coverage=98.71% earned=46.17% all legs per world=75.33% invalid/leg=0.00 faults=0 charged_ms/leg=4764
+Transfer: worlds=50 legs=100  A W/D/L=[27, 6, 67] points=30.00%
+  Paired stratified bootstrap 95%=[22.00%, 38.50%]
+  compressed=31.0% mixed=29.0%
+  A: all=88.00% coverage=98.41% earned=36.53% all legs per world=78.00% invalid/leg=0.00 faults=0 charged_ms/leg=4407
+  B: all=83.00% coverage=98.12% earned=40.70% all legs per world=70.00% invalid/leg=0.00 faults=0 charged_ms/leg=4878

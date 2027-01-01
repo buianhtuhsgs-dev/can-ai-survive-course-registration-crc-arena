@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "dispatch",
+  "version": "1.0.0",
+  "title": "Parcel Dispatch",
+  "engine": "dispatch",
+  "cases": [
+    {"group": "steady", "config": {"waves": 6, "batch": 4, "window_ms": 7000, "target": 9}},
+    {"group": "express", "config": {"waves": 10, "batch": 2, "window_ms": 3000, "target": 6}},
+    {"group": "bursts", "config": {"waves": 3, "batch": 6, "window_ms": 6300, "target": 6}}
+  ]
+}

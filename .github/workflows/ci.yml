@@ -1,0 +1,44 @@
+name: reference checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -v
+      - run: python -m crc_arena.tasks list --directory community
+      - run: python -m crc_arena.tasks check dispatch
+      - run: python -m crc_arena.tasks check blackout-lab
+      - run: python -m crc_arena.tasks check registration
+      - run: python -m crc_arena.tasks new alpine --engine dispatch --out runs/alpine
+      - run: python -m crc_arena.tasks run runs/alpine/task.json first nearest --public-seed 15 --out runs/alpine-demo
+      - run: python -m crc_arena.tasks verify runs/alpine-demo
+      - run: python -m crc_arena demo
+      - run: python -m crc_arena verify runs/demo
+      - run: python -m crc_arena verify examples/relay
+      - run: python -m crc_arena report examples/study/hybrid-repair-300 --json
+      - run: python -m crc_arena duel adaptive anchor --groups threshold --cases 2 --public-seed 50 --jobs 2 --out runs/smoke
+      - run: python -m crc_arena verify runs/smoke
+  study:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m tools.check_release --jobs 2
+      - run: python -m tools.panel examples/panel --verify --jobs 2
+      - run: python -m tools.spillovers --jobs 2 --check examples/spillovers.json
+      - run: python -m crc_arena.tasks verify examples/tasks/dispatch
+      - run: python -m crc_arena.tasks verify examples/tasks/blackout
+      - run: python -m crc_arena.tasks verify examples/tasks/permits --trust-engine community/permits/engine.py
+      - run: python -m unittest community.permits.test_task

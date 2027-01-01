@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0-rc.2",
+  "names": [
+    "Rond (text relay)",
+    "planner"
+  ],
+  "entrants": [
+    "model",
+    "planner"
+  ],
+  "files": {
+    "engine.py": "c5a5b5786bfd75c16b2484d34b0e35fc2b47e01321e4b7c0c7a96ca512ff1af9",
+    "worlds.py": "512045b71c38a3e1b08fc8a7d2cad644b6285f287b93bc3d0fb93c8a4bee530e",
+    "agents.py": "4b43dbeffc9e72d45a021d250bb1977bbcd5ea4e4a7c07b28d622c92a56cafb9",
+    "new_agents.py": "2480566ad30a1bbd7b97981b1cc6d59eb99d57e5828290261c8e69ae66e0e26e",
+    "exact.py": "c9443f8cf5a9680bd5db8d88a38896e8b77916a4f6132be8873e6eecf9e0f50e",
+    "scoring.py": "9dc31bc6c1d3392071e3bcdb2e0aa9136ec60b0eed9055a4f10dec84cb549953",
+    "model_client.py": "7a27018998f5fca438bf14438a380003893eca8cfae531f025a7811365f90f6b",
+    "instructions.txt": "83d8aeac1cf44883c0b369e39faa84fe83614f7d5305720ca7fcb12c036d3eb4",
+    "contest.py": "af51cd3e4df4e32728a82e4f8aa325578fe18f24da018879ca3374210a3e0211",
+    "report.py": "92088c46165c39d4ac4461c3a6dc41381e763065eff1decc6f7536bafb561463",
+    "__init__.py": "e48b3b57c95ff7a935abe61f43307406f52c94456df5ca33236647bbd51f374a",
+    "replay.py": "d0609fc1380445d30b143fef0a9a6425ec8f386a6678053b38b07b830f9a8bbb",
+    "opportunity.py": "d3d519344643a907f94fc6985dcdab9944d2d9f6541962ca9ef969e91f293a34",
+    "__main__.py": "a883d7585ab0a5c1fb5cb101e0222b51be3ab105f9ba0d04e19e536d0731d96f"
+  },
+  "cases": [
+    [
+      "shift",
+      46296840949535749280443585645955872
+    ]
+  ],
+  "repeats": 1,
+  "python": "3.12.16",
+  "step_ms": 300,
+  "audit": true,
+  "practice": false,
+  "bridge": "df65862d73168c152f0f4a719fdd2f30e29a1400d60dd9a3d2bdf34b42bb2774",
+  "mode": "manual relay, separate sessions, unmetered. Demonstration only"
+}

@@ -1,0 +1,41 @@
+{
+  "legs": 180,
+  "seed_blocks": 30,
+  "full_trace_bytes": 28564089,
+  "compact_jsonl_bytes": 856524,
+  "reduction": 0.970013957035353,
+  "interventions": {
+    "early": {
+      "anchor": {
+        "completion_delta": -0.08333333333333333,
+        "ci95": [
+          -0.21666666666666667,
+          0.05
+        ]
+      },
+      "planner": {
+        "completion_delta": -0.016666666666666666,
+        "ci95": [
+          -0.13333333333333333,
+          0.1
+        ]
+      }
+    },
+    "late": {
+      "anchor": {
+        "completion_delta": -0.03333333333333333,
+        "ci95": [
+          -0.1,
+          0.0
+        ]
+      },
+      "planner": {
+        "completion_delta": 0.016666666666666666,
+        "ci95": [
+          -0.03333333333333333,
+          0.08333333333333333
+        ]
+      }
+    }
+  }
+}

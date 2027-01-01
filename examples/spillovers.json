@@ -1,0 +1,2697 @@
+{
+  "policies": [
+    "anchor",
+    "hybrid"
+  ],
+  "fixed_opponent": "planner",
+  "summary": {
+    "boards": 90,
+    "paired_legs": 180,
+    "focal_before": 121,
+    "focal_after": 163,
+    "other_exposures": 6300,
+    "other_gains": 134,
+    "other_losses": 145,
+    "affected_legs": 126,
+    "same_total_new_people": 38,
+    "all_before": 2750,
+    "all_after": 2781,
+    "focal": {
+      "mean_delta": 0.23333333333333334,
+      "ci95": [
+        0.15555555555555556,
+        0.3055555555555556
+      ]
+    },
+    "others": {
+      "mean_delta": -0.06111111111111111,
+      "ci95": [
+        -0.2611111111111111,
+        0.1388888888888889
+      ]
+    },
+    "all": {
+      "mean_delta": 0.17222222222222222,
+      "ci95": [
+        -0.027777777777777776,
+        0.3611111111111111
+      ]
+    }
+  },
+  "illustration": {
+    "board": 3,
+    "group": "scarce",
+    "seatA": 0,
+    "before": [
+      [],
+      [
+        "DATA",
+        "HCM",
+        "POL",
+        "SKILL"
+      ],
+      [
+        "BIO",
+        "POL"
+      ],
+      [
+        "MAT"
+      ],
+      [],
+      [
+        "BIO"
+      ],
+      [],
+      [],
+      [
+        "ORG"
+      ],
+      [
+        "MAT"
+      ],
+      [],
+      [
+        "DATA",
+        "SKILL"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "ORG"
+      ],
+      [
+        "BIO",
+        "DATA",
+        "POL"
+      ],
+      [
+        "ANA",
+        "BIO",
+        "DATA",
+        "MAT",
+        "ORG",
+        "SKILL"
+      ],
+      [],
+      [],
+      [
+        "ANA",
+        "BIO"
+      ],
+      [
+        "DATA",
+        "POL",
+        "SKILL"
+      ],
+      [],
+      [
+        "MAT",
+        "POL"
+      ],
+      [
+        "BIO"
+      ],
+      [
+        "ANA",
+        "DATA",
+        "ORG",
+        "SKILL"
+      ],
+      [
+        "POL"
+      ],
+      [
+        "ORG"
+      ],
+      [
+        "MAT",
+        "ORG"
+      ],
+      [],
+      [
+        "SKILL"
+      ],
+      [
+        "MAT"
+      ],
+      [],
+      [
+        "POL"
+      ]
+    ],
+    "after": [
+      [],
+      [
+        "DATA",
+        "POL"
+      ],
+      [
+        "BIO",
+        "ORG"
+      ],
+      [
+        "MAT"
+      ],
+      [],
+      [
+        "BIO"
+      ],
+      [],
+      [],
+      [
+        "POL"
+      ],
+      [],
+      [
+        "ANA"
+      ],
+      [
+        "SKILL"
+      ],
+      [],
+      [],
+      [
+        "POL"
+      ],
+      [],
+      [],
+      [
+        "ORG"
+      ],
+      [
+        "ANA",
+        "BIO",
+        "DATA"
+      ],
+      [
+        "ANA",
+        "BIO",
+        "DATA",
+        "HCM",
+        "MAT",
+        "ORG",
+        "SKILL"
+      ],
+      [],
+      [],
+      [
+        "BIO",
+        "DATA",
+        "MAT"
+      ],
+      [
+        "DATA",
+        "POL",
+        "SKILL"
+      ],
+      [],
+      [
+        "DATA",
+        "MAT",
+        "POL"
+      ],
+      [
+        "BIO"
+      ],
+      [
+        "DATA",
+        "ORG",
+        "SKILL"
+      ],
+      [
+        "POL",
+        "SKILL"
+      ],
+      [
+        "ORG"
+      ],
+      [
+        "MAT",
+        "ORG"
+      ],
+      [],
+      [],
+      [
+        "MAT"
+      ],
+      [],
+      [
+        "POL",
+        "SKILL"
+      ]
+    ]
+  },
+  "paired_legs": [
+    {
+      "board": 0,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 20,
+      "total_after": 21,
+      "other_gains": [
+        20,
+        33
+      ],
+      "other_losses": [
+        32
+      ]
+    },
+    {
+      "board": 0,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 19,
+      "total_after": 21,
+      "other_gains": [
+        20
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 1,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 16,
+      "total_after": 18,
+      "other_gains": [
+        14,
+        28
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 1,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 16,
+      "total_after": 18,
+      "other_gains": [
+        14,
+        28
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 2,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 19,
+      "other_gains": [
+        30
+      ],
+      "other_losses": [
+        2
+      ]
+    },
+    {
+      "board": 2,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 19,
+      "other_gains": [
+        30
+      ],
+      "other_losses": [
+        2
+      ]
+    },
+    {
+      "board": 3,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 15,
+      "total_after": 15,
+      "other_gains": [
+        9,
+        32
+      ],
+      "other_losses": [
+        10,
+        14
+      ]
+    },
+    {
+      "board": 3,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 13,
+      "total_after": 15,
+      "other_gains": [
+        7,
+        9,
+        10
+      ],
+      "other_losses": [
+        20
+      ]
+    },
+    {
+      "board": 4,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 15,
+      "total_after": 15,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 4,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 15,
+      "total_after": 15,
+      "other_gains": [],
+      "other_losses": [
+        9
+      ]
+    },
+    {
+      "board": 5,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 25,
+      "total_after": 25,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 5,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 25,
+      "total_after": 25,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 6,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 16,
+      "total_after": 16,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 6,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 0,
+      "total_before": 16,
+      "total_after": 15,
+      "other_gains": [
+        9
+      ],
+      "other_losses": [
+        32
+      ]
+    },
+    {
+      "board": 7,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 6,
+      "total_after": 8,
+      "other_gains": [
+        3
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 7,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 6,
+      "total_after": 7,
+      "other_gains": [
+        0,
+        34
+      ],
+      "other_losses": [
+        3
+      ]
+    },
+    {
+      "board": 8,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 23,
+      "total_after": 24,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 8,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 24,
+      "total_after": 24,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 9,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 17,
+      "total_after": 19,
+      "other_gains": [
+        1,
+        25,
+        28,
+        32,
+        35
+      ],
+      "other_losses": [
+        20,
+        23,
+        33
+      ]
+    },
+    {
+      "board": 9,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 21,
+      "total_after": 24,
+      "other_gains": [
+        25,
+        28,
+        32
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 10,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 9,
+      "total_after": 9,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 10,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 8,
+      "total_after": 8,
+      "other_gains": [
+        11
+      ],
+      "other_losses": [
+        26
+      ]
+    },
+    {
+      "board": 11,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 22,
+      "total_after": 21,
+      "other_gains": [
+        13,
+        15
+      ],
+      "other_losses": [
+        5,
+        7,
+        17
+      ]
+    },
+    {
+      "board": 11,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 22,
+      "total_after": 21,
+      "other_gains": [
+        13,
+        15
+      ],
+      "other_losses": [
+        5,
+        7,
+        17
+      ]
+    },
+    {
+      "board": 12,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 26,
+      "total_after": 26,
+      "other_gains": [
+        16
+      ],
+      "other_losses": [
+        10
+      ]
+    },
+    {
+      "board": 12,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 26,
+      "total_after": 26,
+      "other_gains": [
+        16
+      ],
+      "other_losses": [
+        24
+      ]
+    },
+    {
+      "board": 13,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 4,
+      "total_after": 5,
+      "other_gains": [
+        31
+      ],
+      "other_losses": [
+        27
+      ]
+    },
+    {
+      "board": 13,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 4,
+      "total_after": 4,
+      "other_gains": [],
+      "other_losses": [
+        27
+      ]
+    },
+    {
+      "board": 14,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 4,
+      "total_after": 3,
+      "other_gains": [],
+      "other_losses": [
+        24
+      ]
+    },
+    {
+      "board": 14,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 3,
+      "total_after": 3,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 15,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 15,
+      "total_after": 15,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 15,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 15,
+      "total_after": 15,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 16,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 15,
+      "total_after": 16,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 16,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 15,
+      "total_after": 16,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 17,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 21,
+      "total_after": 21,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 17,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 21,
+      "total_after": 21,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 18,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 6,
+      "total_after": 7,
+      "other_gains": [
+        7
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 18,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 7,
+      "total_after": 7,
+      "other_gains": [
+        30
+      ],
+      "other_losses": [
+        20
+      ]
+    },
+    {
+      "board": 19,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 21,
+      "total_after": 21,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 19,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 21,
+      "total_after": 21,
+      "other_gains": [],
+      "other_losses": [
+        22
+      ]
+    },
+    {
+      "board": 20,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 15,
+      "total_after": 14,
+      "other_gains": [
+        22
+      ],
+      "other_losses": [
+        7,
+        25
+      ]
+    },
+    {
+      "board": 20,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 13,
+      "total_after": 14,
+      "other_gains": [
+        9,
+        25
+      ],
+      "other_losses": [
+        10
+      ]
+    },
+    {
+      "board": 21,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 9,
+      "total_after": 10,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 21,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 9,
+      "total_after": 10,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 22,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 10,
+      "total_after": 10,
+      "other_gains": [],
+      "other_losses": [
+        27
+      ]
+    },
+    {
+      "board": 22,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 10,
+      "total_after": 9,
+      "other_gains": [],
+      "other_losses": [
+        13
+      ]
+    },
+    {
+      "board": 23,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 21,
+      "total_after": 21,
+      "other_gains": [
+        21,
+        25
+      ],
+      "other_losses": [
+        8,
+        35
+      ]
+    },
+    {
+      "board": 23,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 21,
+      "total_after": 22,
+      "other_gains": [
+        8
+      ],
+      "other_losses": [
+        35
+      ]
+    },
+    {
+      "board": 24,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 6,
+      "total_after": 7,
+      "other_gains": [
+        8
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 24,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 6,
+      "total_after": 7,
+      "other_gains": [
+        8
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 25,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 8,
+      "total_after": 7,
+      "other_gains": [
+        11
+      ],
+      "other_losses": [
+        17,
+        18
+      ]
+    },
+    {
+      "board": 25,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 8,
+      "total_after": 7,
+      "other_gains": [
+        11
+      ],
+      "other_losses": [
+        17,
+        18
+      ]
+    },
+    {
+      "board": 26,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 26,
+      "total_after": 22,
+      "other_gains": [],
+      "other_losses": [
+        11,
+        13,
+        17,
+        24
+      ]
+    },
+    {
+      "board": 26,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 26,
+      "total_after": 22,
+      "other_gains": [],
+      "other_losses": [
+        11,
+        13,
+        17,
+        24
+      ]
+    },
+    {
+      "board": 27,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 22,
+      "total_after": 22,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 27,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 22,
+      "total_after": 22,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 28,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 16,
+      "total_after": 18,
+      "other_gains": [
+        19,
+        26
+      ],
+      "other_losses": [
+        24
+      ]
+    },
+    {
+      "board": 28,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 16,
+      "total_after": 16,
+      "other_gains": [
+        21,
+        35
+      ],
+      "other_losses": [
+        0,
+        29
+      ]
+    },
+    {
+      "board": 29,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 22,
+      "total_after": 24,
+      "other_gains": [
+        6,
+        10,
+        29
+      ],
+      "other_losses": [
+        34
+      ]
+    },
+    {
+      "board": 29,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 22,
+      "total_after": 24,
+      "other_gains": [
+        13,
+        23
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 30,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": [
+        15
+      ]
+    },
+    {
+      "board": 30,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 19,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": [
+        15
+      ]
+    },
+    {
+      "board": 31,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 18,
+      "other_gains": [
+        1
+      ],
+      "other_losses": [
+        20
+      ]
+    },
+    {
+      "board": 31,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 19,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": [
+        20
+      ]
+    },
+    {
+      "board": 32,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 8,
+      "total_after": 7,
+      "other_gains": [
+        15
+      ],
+      "other_losses": [
+        1,
+        27
+      ]
+    },
+    {
+      "board": 32,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 5,
+      "total_after": 7,
+      "other_gains": [
+        2,
+        32
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 33,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 14,
+      "total_after": 13,
+      "other_gains": [],
+      "other_losses": [
+        7
+      ]
+    },
+    {
+      "board": 33,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 14,
+      "total_after": 13,
+      "other_gains": [],
+      "other_losses": [
+        7
+      ]
+    },
+    {
+      "board": 34,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 7,
+      "total_after": 8,
+      "other_gains": [
+        22,
+        35
+      ],
+      "other_losses": [
+        15,
+        16
+      ]
+    },
+    {
+      "board": 34,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 7,
+      "total_after": 8,
+      "other_gains": [
+        22,
+        35
+      ],
+      "other_losses": [
+        15,
+        16
+      ]
+    },
+    {
+      "board": 35,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 32,
+      "total_after": 32,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 35,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 32,
+      "total_after": 32,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 36,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 6,
+      "total_after": 8,
+      "other_gains": [
+        3,
+        35
+      ],
+      "other_losses": [
+        9
+      ]
+    },
+    {
+      "board": 36,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 7,
+      "total_after": 8,
+      "other_gains": [
+        35
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 37,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 8,
+      "total_after": 9,
+      "other_gains": [
+        13,
+        29
+      ],
+      "other_losses": [
+        32
+      ]
+    },
+    {
+      "board": 37,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 9,
+      "total_after": 10,
+      "other_gains": [
+        10,
+        29
+      ],
+      "other_losses": [
+        13
+      ]
+    },
+    {
+      "board": 38,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 11,
+      "total_after": 11,
+      "other_gains": [],
+      "other_losses": [
+        31
+      ]
+    },
+    {
+      "board": 38,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 11,
+      "total_after": 11,
+      "other_gains": [],
+      "other_losses": [
+        3
+      ]
+    },
+    {
+      "board": 39,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 19,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": [
+        19
+      ]
+    },
+    {
+      "board": 39,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 17,
+      "total_after": 19,
+      "other_gains": [
+        15,
+        18
+      ],
+      "other_losses": [
+        22
+      ]
+    },
+    {
+      "board": 40,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 5,
+      "total_after": 7,
+      "other_gains": [
+        3
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 40,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 6,
+      "total_after": 5,
+      "other_gains": [],
+      "other_losses": [
+        12
+      ]
+    },
+    {
+      "board": 41,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 19,
+      "total_after": 19,
+      "other_gains": [
+        26
+      ],
+      "other_losses": [
+        14
+      ]
+    },
+    {
+      "board": 41,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 19,
+      "total_after": 19,
+      "other_gains": [
+        26
+      ],
+      "other_losses": [
+        14
+      ]
+    },
+    {
+      "board": 42,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 27,
+      "total_after": 24,
+      "other_gains": [
+        4,
+        32
+      ],
+      "other_losses": [
+        2,
+        5,
+        8,
+        12,
+        14
+      ]
+    },
+    {
+      "board": 42,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 27,
+      "total_after": 27,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 43,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 17,
+      "total_after": 17,
+      "other_gains": [
+        11
+      ],
+      "other_losses": [
+        22
+      ]
+    },
+    {
+      "board": 43,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 17,
+      "total_after": 17,
+      "other_gains": [
+        11
+      ],
+      "other_losses": [
+        22
+      ]
+    },
+    {
+      "board": 44,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 15,
+      "total_after": 15,
+      "other_gains": [],
+      "other_losses": [
+        3
+      ]
+    },
+    {
+      "board": 44,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 15,
+      "total_after": 16,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 45,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": [
+        1
+      ]
+    },
+    {
+      "board": 45,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 17,
+      "total_after": 18,
+      "other_gains": [
+        8
+      ],
+      "other_losses": [
+        6
+      ]
+    },
+    {
+      "board": 46,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 23,
+      "total_after": 23,
+      "other_gains": [
+        27
+      ],
+      "other_losses": [
+        9
+      ]
+    },
+    {
+      "board": 46,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 23,
+      "total_after": 22,
+      "other_gains": [],
+      "other_losses": [
+        35
+      ]
+    },
+    {
+      "board": 47,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 12,
+      "total_after": 12,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 47,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 12,
+      "total_after": 12,
+      "other_gains": [],
+      "other_losses": [
+        9
+      ]
+    },
+    {
+      "board": 48,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 9,
+      "total_after": 10,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 48,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 9,
+      "total_after": 8,
+      "other_gains": [],
+      "other_losses": [
+        0
+      ]
+    },
+    {
+      "board": 49,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 30,
+      "total_after": 29,
+      "other_gains": [],
+      "other_losses": [
+        5
+      ]
+    },
+    {
+      "board": 49,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 28,
+      "total_after": 28,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 50,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 20,
+      "total_after": 20,
+      "other_gains": [
+        5
+      ],
+      "other_losses": [
+        1
+      ]
+    },
+    {
+      "board": 50,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 20,
+      "total_after": 21,
+      "other_gains": [
+        5
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 51,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 5,
+      "total_after": 6,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 51,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 6,
+      "total_after": 6,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 52,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 10,
+      "total_after": 10,
+      "other_gains": [
+        33
+      ],
+      "other_losses": [
+        18,
+        34
+      ]
+    },
+    {
+      "board": 52,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 9,
+      "total_after": 10,
+      "other_gains": [
+        35
+      ],
+      "other_losses": [
+        34
+      ]
+    },
+    {
+      "board": 53,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 53,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 54,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 19,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": [
+        19
+      ]
+    },
+    {
+      "board": 54,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 19,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": [
+        19
+      ]
+    },
+    {
+      "board": 55,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 16,
+      "total_after": 16,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 55,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 16,
+      "total_after": 16,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 56,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 7,
+      "total_after": 6,
+      "other_gains": [],
+      "other_losses": [
+        3
+      ]
+    },
+    {
+      "board": 56,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 7,
+      "total_after": 6,
+      "other_gains": [],
+      "other_losses": [
+        3
+      ]
+    },
+    {
+      "board": 57,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 19,
+      "other_gains": [
+        6
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 57,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 19,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 58,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 20,
+      "total_after": 17,
+      "other_gains": [],
+      "other_losses": [
+        16,
+        29,
+        32
+      ]
+    },
+    {
+      "board": 58,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 20,
+      "total_after": 19,
+      "other_gains": [],
+      "other_losses": [
+        29
+      ]
+    },
+    {
+      "board": 59,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 12,
+      "total_after": 12,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 59,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 12,
+      "total_after": 12,
+      "other_gains": [],
+      "other_losses": [
+        7
+      ]
+    },
+    {
+      "board": 60,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 24,
+      "total_after": 22,
+      "other_gains": [],
+      "other_losses": [
+        8,
+        28
+      ]
+    },
+    {
+      "board": 60,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 23,
+      "total_after": 22,
+      "other_gains": [],
+      "other_losses": [
+        8
+      ]
+    },
+    {
+      "board": 61,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 0,
+      "total_before": 9,
+      "total_after": 12,
+      "other_gains": [
+        1,
+        3,
+        5,
+        19,
+        33,
+        34
+      ],
+      "other_losses": [
+        28,
+        35
+      ]
+    },
+    {
+      "board": 61,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 0,
+      "total_before": 11,
+      "total_after": 13,
+      "other_gains": [
+        3,
+        9,
+        19,
+        33
+      ],
+      "other_losses": [
+        14
+      ]
+    },
+    {
+      "board": 62,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 0,
+      "total_before": 18,
+      "total_after": 18,
+      "other_gains": [
+        11
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 62,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 20,
+      "other_gains": [
+        11,
+        24
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 63,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 12,
+      "total_after": 10,
+      "other_gains": [
+        27
+      ],
+      "other_losses": [
+        21,
+        26,
+        35
+      ]
+    },
+    {
+      "board": 63,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 12,
+      "total_after": 11,
+      "other_gains": [
+        27
+      ],
+      "other_losses": [
+        26,
+        35
+      ]
+    },
+    {
+      "board": 64,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 8,
+      "total_after": 10,
+      "other_gains": [
+        12,
+        15
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 64,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 8,
+      "total_after": 10,
+      "other_gains": [
+        12,
+        15
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 65,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 5,
+      "total_after": 3,
+      "other_gains": [],
+      "other_losses": [
+        2,
+        35
+      ]
+    },
+    {
+      "board": 65,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 5,
+      "total_after": 4,
+      "other_gains": [],
+      "other_losses": [
+        35
+      ]
+    },
+    {
+      "board": 66,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 20,
+      "total_after": 20,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 66,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 20,
+      "total_after": 20,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 67,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 7,
+      "total_after": 8,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 67,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 8,
+      "total_after": 8,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 68,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 22,
+      "total_after": 21,
+      "other_gains": [],
+      "other_losses": [
+        33
+      ]
+    },
+    {
+      "board": 68,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 22,
+      "total_after": 21,
+      "other_gains": [],
+      "other_losses": [
+        33
+      ]
+    },
+    {
+      "board": 69,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 12,
+      "total_after": 13,
+      "other_gains": [
+        28,
+        29,
+        32
+      ],
+      "other_losses": [
+        6,
+        25
+      ]
+    },
+    {
+      "board": 69,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 13,
+      "total_after": 13,
+      "other_gains": [
+        29,
+        32
+      ],
+      "other_losses": [
+        6,
+        25
+      ]
+    },
+    {
+      "board": 70,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 8,
+      "total_after": 7,
+      "other_gains": [],
+      "other_losses": [
+        9
+      ]
+    },
+    {
+      "board": 70,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 6,
+      "total_after": 6,
+      "other_gains": [
+        0
+      ],
+      "other_losses": [
+        9
+      ]
+    },
+    {
+      "board": 71,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 12,
+      "total_after": 13,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 71,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 12,
+      "total_after": 13,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 72,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 16,
+      "total_after": 16,
+      "other_gains": [
+        3,
+        13
+      ],
+      "other_losses": [
+        14,
+        19
+      ]
+    },
+    {
+      "board": 72,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 16,
+      "total_after": 17,
+      "other_gains": [
+        13,
+        17
+      ],
+      "other_losses": [
+        14
+      ]
+    },
+    {
+      "board": 73,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 8,
+      "total_after": 8,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 73,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 8,
+      "total_after": 8,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 74,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 12,
+      "total_after": 13,
+      "other_gains": [
+        18,
+        26
+      ],
+      "other_losses": [
+        19
+      ]
+    },
+    {
+      "board": 74,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 12,
+      "total_after": 13,
+      "other_gains": [
+        18,
+        26
+      ],
+      "other_losses": [
+        19
+      ]
+    },
+    {
+      "board": 75,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 10,
+      "total_after": 11,
+      "other_gains": [
+        11
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 75,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 10,
+      "total_after": 11,
+      "other_gains": [
+        11
+      ],
+      "other_losses": [
+        24
+      ]
+    },
+    {
+      "board": 76,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 11,
+      "total_after": 11,
+      "other_gains": [
+        4
+      ],
+      "other_losses": [
+        5,
+        27
+      ]
+    },
+    {
+      "board": 76,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 11,
+      "total_after": 11,
+      "other_gains": [
+        4
+      ],
+      "other_losses": [
+        5,
+        27
+      ]
+    },
+    {
+      "board": 77,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 8,
+      "total_after": 7,
+      "other_gains": [],
+      "other_losses": [
+        29
+      ]
+    },
+    {
+      "board": 77,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 7,
+      "total_after": 8,
+      "other_gains": [
+        22
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 78,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 20,
+      "total_after": 20,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 78,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 20,
+      "total_after": 20,
+      "other_gains": [
+        27
+      ],
+      "other_losses": [
+        26
+      ]
+    },
+    {
+      "board": 79,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 18,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 79,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 17,
+      "total_after": 18,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 80,
+      "group": "scarce",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 2,
+      "total_after": 2,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 80,
+      "group": "scarce",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 2,
+      "total_after": 3,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 81,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 20,
+      "total_after": 21,
+      "other_gains": [
+        5
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 81,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 20,
+      "total_after": 21,
+      "other_gains": [
+        5
+      ],
+      "other_losses": []
+    },
+    {
+      "board": 82,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 9,
+      "total_after": 9,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 82,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 9,
+      "total_after": 9,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 83,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 30,
+      "total_after": 30,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 83,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 30,
+      "total_after": 30,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 84,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 10,
+      "total_after": 11,
+      "other_gains": [
+        30
+      ],
+      "other_losses": [
+        1
+      ]
+    },
+    {
+      "board": 84,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 10,
+      "total_after": 10,
+      "other_gains": [],
+      "other_losses": [
+        5
+      ]
+    },
+    {
+      "board": 85,
+      "group": "outage",
+      "seatA": 0,
+      "focal_before": 0,
+      "focal_after": 1,
+      "total_before": 21,
+      "total_after": 22,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 85,
+      "group": "outage",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 22,
+      "total_after": 22,
+      "other_gains": [
+        23
+      ],
+      "other_losses": [
+        33
+      ]
+    },
+    {
+      "board": 86,
+      "group": "calm",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 28,
+      "total_after": 28,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 86,
+      "group": "calm",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 28,
+      "total_after": 28,
+      "other_gains": [],
+      "other_losses": []
+    },
+    {
+      "board": 87,
+      "group": "churn",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 26,
+      "total_after": 26,
+      "other_gains": [
+        12
+      ],
+      "other_losses": [
+        13
+      ]
+    },
+    {
+      "board": 87,
+      "group": "churn",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 26,
+      "total_after": 26,
+      "other_gains": [
+        12
+      ],
+      "other_losses": [
+        13
+      ]
+    },
+    {
+      "board": 88,
+      "group": "rush",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 22,
+      "total_after": 20,
+      "other_gains": [],
+      "other_losses": [
+        4,
+        34
+      ]
+    },
+    {
+      "board": 88,
+      "group": "rush",
+      "seatA": 1,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 23,
+      "total_after": 21,
+      "other_gains": [],
+      "other_losses": [
+        28,
+        34
+      ]
+    },
+    {
+      "board": 89,
+      "group": "shift",
+      "seatA": 0,
+      "focal_before": 1,
+      "focal_after": 1,
+      "total_before": 19,
+      "total_after": 19,
+      "other_gains": [
+        24
+      ],
+      "other_losses": [
+        1
+      ]
+    },
+    {
+      "board": 89,
+      "group": "shift",
+      "seatA": 1,
+      "focal_before": 0,
+      "focal_after": 0,
+      "total_before": 18,
+      "total_after": 19,
+      "other_gains": [
+        6,
+        22
+      ],
+      "other_losses": [
+        3
+      ]
+    }
+  ]
+}

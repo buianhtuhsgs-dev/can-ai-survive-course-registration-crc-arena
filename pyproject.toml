@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crc-arena"
+version = "2.0.0rc3"
+description = "Course Registration Challenge, an interactive multi-agent evaluation"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = []
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+crc-arena = "crc_arena.__main__:main"
+crc-tasks = "crc_arena.tasks.__main__:main"
+
+[tool.setuptools]
+packages = ["crc_arena", "crc_arena.tasks", "crc_arena.tasks.packs"]
+
+[tool.setuptools.package-data]
+crc_arena = ["instructions.txt"]
+"crc_arena.tasks.packs" = ["*.json"]

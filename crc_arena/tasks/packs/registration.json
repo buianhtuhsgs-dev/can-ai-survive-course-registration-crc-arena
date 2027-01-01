@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "registration",
+  "version": "1.0.0",
+  "title": "Course Registration Challenge · Core",
+  "engine": "registration",
+  "cases": [
+    {"group": "calm", "config": {"regime": "calm"}},
+    {"group": "scarce", "config": {"regime": "scarce"}},
+    {"group": "rush", "config": {"regime": "rush"}},
+    {"group": "outage", "config": {"regime": "outage"}},
+    {"group": "churn", "config": {"regime": "churn"}},
+    {"group": "shift", "config": {"regime": "shift"}}
+  ]
+}
